@@ -3,7 +3,7 @@ institutions:
     location: Bern, Switzerland
     members:
       - name: Valentin Hirschi
-        role: Loop amplitudes (MadLoop) & pyAmpliCol
+        role: Loop amplitudes (MadLoop) & (py)AmpliCol
         url: https://www.itp.unibe.ch/about_us/people/people/index_eng.html?id=248
         photo: /assets/images/team/valentin-hirschi.jpg
 
@@ -67,7 +67,7 @@ institutions:
     location: Krakow, Poland
     members:
       - name: Richard Ruiz
-        role: BSM models & heavy neutrino production
+        role: Polarised samples & effective vector-boson approximation
         url: https://th.ifj.edu.pl/rruiz/
         photo: /assets/images/team/richard-ruiz.png
 
@@ -87,11 +87,11 @@ institutions:
     location: Lund, Sweden
     members:
       - name: Rikkert Frederix
-        role: FxFx NLO multi-jet merging
+        role: (py)AmpliCol & FxFx merging
         url: https://www.particle-nuclear.lu.se/rikkert-frederix
         photo: /assets/images/team/rikkert-frederix.webp
       - name: Timea Vitos
-        role: pyAmpliCol & high-multiplicity generation
+        role: (py)AmpliCol & high-multiplicity generation
         url: https://www.lunduniversity.lu.se/lucat/user/e1d79104e305b7208704a70b77dbc483
         photo: /assets/images/team/timea-vitos.webp
 
@@ -99,7 +99,7 @@ institutions:
     location: Milan, Italy
     members:
       - name: Ramon Winterhalder
-        role: MadNIS neural importance sampling
+        role: MadNIS, MadSpace & ML methods
         url: https://www.rpwinterhalder.com/
         photo: /assets/images/team/ramon-winterhalder.jpg
       - name: Marco Zaro
