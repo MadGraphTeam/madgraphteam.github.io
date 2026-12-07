@@ -88,6 +88,14 @@ contributing:
     doi: ""
     note: "Submitted"
 
+  - title: "MadNIS, Ready for Production at LO"
+    authors: "T. Heimel, O. Mattelaer, D. Massaro, R. Winterhalder"
+    journal: ""
+    year: 2026
+    arxiv: "2610.17177"
+    doi: ""
+    note: "Submitted"
+
   - title: "MadNIS Reloaded"
     authors: "T. Heimel, R. Winterhalder, A. Butter, J. Isaacson, C. Krause, F. Maltoni, O. Mattelaer, T. Plehn"
     journal: "SciPost Phys. 17 (2024) 023"
@@ -103,6 +111,14 @@ contributing:
     arxiv: "2212.06172"
     doi: "10.21468/SciPostPhys.15.4.141"
     note: ""
+
+  - title: "MadAgents"
+    authors: "T. Plehn, D. Schiller, N. Schmal"
+    journal: ""
+    year: 2026
+    arxiv: "2601.21015"
+    doi: ""
+    note: "Submitted"
 
   - title: "Automated event generation for loop-induced processes"
     authors: "V. Hirschi, O. Mattelaer"
