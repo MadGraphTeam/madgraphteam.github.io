@@ -1,7 +1,10 @@
 # MadGraph collaboration members, rendered on /team/.
 # Keep this list sorted alphabetically by surname: the page shows it in file order.
 # affiliations: list the primary affiliation first.
-# url and photo are optional; without a photo the card shows the person's initials.
+# photo is optional; without a photo the card shows the person's initials.
+# Optional links, each shown as a small icon on the card:
+#   url (personal or institutional website) and inspire (INSPIRE author profile).
+#   Give full URLs, e.g. inspire: "https://inspirehep.net/authors/1234567".
 people:
   - name: "Spyros Argyropoulos"
     role: "Spin-density formalism (MadSpin)"
@@ -46,9 +49,8 @@ people:
     photo: "/assets/images/team/fabio-maltoni.jpg"
 
   - name: "Daniele Massaro"
-    role: "GPU acceleration (MadMatrix)"
+    role: "Hardware acceleration (MadMatrix)"
     affiliations: ["CERN"]
-    url: "https://github.com/Qubitol"
     photo: "/assets/images/team/daniele-massaro.png"
 
   - name: "Olivier Mattelaer"

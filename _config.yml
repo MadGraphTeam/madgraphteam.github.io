@@ -20,7 +20,7 @@ plugins:
 # ------------------------------------------------------------------
 # Legacy stable release (MadGraph5_aMC@NLO) — linked from the footer
 # ------------------------------------------------------------------
-mg5_version: "3.7.1"
+mg5_version: "3.8.1"
 
 # Primary links
 github_url:       "https://github.com/mg5amcnlo/mg5amcnlo"        # MadGraph5_aMC@NLO source (3.x)
@@ -40,6 +40,7 @@ mirror_ucl:     "https://madgraph.phys.ucl.ac.be"              # download mirror
 # MadGraph7 links
 mg7_github_url:   "https://github.com/MadGraphTeam/MadGraph7"
 mg7_issues_url:   "https://github.com/MadGraphTeam/MadGraph7/issues"
+site_repo_url:    "https://github.com/MadGraphTeam/madgraphteam.github.io"   # source of this website
 madboard_url:     "https://github.com/MadGraphTeam/MadBoard"
 madagents_url:    "https://github.com/MadGraphTeam/MadAgents"
 mg7_paper_url:    ""   # TODO: arXiv link for "Physics simulations with MadGraph7" once available
