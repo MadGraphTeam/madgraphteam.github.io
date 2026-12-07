@@ -28,11 +28,11 @@ bundle exec jekyll build
 |---|---|
 | Site title, URLs, external links | `_config.yml` |
 | Landing page | `index.html` |
-| Team members and institutions | `_data/team.yml` |
+| Team members | `_data/team.yml` |
 | Publications list | `_data/publications.yml` |
 | Styles | `_sass/main.scss` |
 | Navigation / footer | `_includes/header.html`, `_includes/footer.html` |
 
-Team member photos go in `assets/images/team/` and are referenced in `_data/team.yml` via the `photo:` field (e.g. `photo: /assets/images/team/jane-doe.jpg`).
+Team members are a flat list in `_data/team.yml`, kept in alphabetical order by surname (the page shows them in file order). Each entry has `name`, `role` and `affiliations` (primary first), plus optional `url` and `photo`. Photos go in `assets/images/team/` (e.g. `photo: "/assets/images/team/jane-doe.jpg"`); without one, the card shows the person's initials.
 
 The logo placeholder in the header is a dashed square in `_includes/header.html` — replace the `<div class="logo-placeholder">` element with an `<img>` tag once the logo is ready.

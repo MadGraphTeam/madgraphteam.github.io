@@ -1,145 +1,141 @@
-institutions:
-  - name: Bern University
-    location: Bern, Switzerland
-    members:
-      - name: Valentin Hirschi
-        role: Loop amplitudes (MadLoop) & (py)AmpliCol
-        url: https://www.itp.unibe.ch/about_us/people/people/index_eng.html?id=248
-        photo: /assets/images/team/valentin-hirschi.jpg
+# MadGraph collaboration members, rendered on /team/.
+# Keep this list sorted alphabetically by surname: the page shows it in file order.
+# affiliations: list the primary affiliation first.
+# url and photo are optional; without a photo the card shows the person's initials.
+people:
+  - name: "Spyros Argyropoulos"
+    role: "Spin-density formalism (MadSpin)"
+    affiliations: ["Aristotle University of Thessaloniki"]
+    url: "https://sargyrop.web.cern.ch/"
 
-  - name: Bologna University
-    location: Bologna, Italy
-    members:
-      - name: Davide Pagani
-        role: NLO electroweak corrections
-        url: https://www.unibo.it/sitoweb/davide.pagani5/en
-        photo: /assets/images/team/davide-pagani.png
-      - name: Fabio Maltoni
-        role: Original developer & scientific lead
-        url: https://cp3.irmp.ucl.ac.be/public/member/41
-        photo: /assets/images/team/fabio-maltoni.jpg
+  - name: "Valentin Durupt"
+    role: "Quantum information"
+    affiliations: ["CP3, UCLouvain"]
 
-  - name: CERN
-    location: Geneva, Switzerland
-    members:
-      - name: Stefano Frixione
-        role: MC@NLO matching & FKS subtraction
-        url: https://th-dep.web.cern.ch/roster/frixione-stefano
-        photo: /assets/images/team/stefano-frixione.jpg
-      - name: Daniele Massaro
-        role: GPU acceleration (MadMatrix)
-        url: https://github.com/Qubitol
-        photo: /assets/images/team/daniele-massaro.png
-      - name: Stefan Roiser
-        role: GPU/vector-CPU reengineering
-        url: https://hepsoftwarefoundation.org/profiles/stefan_roiser.html
-        photo: /assets/images/team/stefan-roiser.jpg
-      - name: Andrea Valassi
-        role: Data-parallel matrix elements (MadMatrix)
-      - name: František Stloukal
-        role: Mixed-precision & performance (MadMatrix)
+  - name: "Rikkert Frederix"
+    role: "MC@NLO, FxFx & (py)AmpliCol"
+    affiliations: ["Lund University"]
+    url: "https://www.particle-nuclear.lu.se/rikkert-frederix"
+    photo: "/assets/images/team/rikkert-frederix.webp"
 
-  - name: CP3, UCLouvain
-    location: Louvain-la-Neuve, Belgium
-    members:
-      - name: Theo Heimel
-        role: MadNIS & MadSpace
-        url: https://theoheimel.com/
-        photo: /assets/images/team/theo-heimel.png
-      - name: Fabio Maltoni
-        role: Original developer & scientific lead
-        url: https://cp3.irmp.ucl.ac.be/public/member/41
-        photo: /assets/images/team/fabio-maltoni.jpg
-      - name: Olivier Mattelaer
-        role: Principal maintainer, loop-induced processes
-        url: https://cp3.irmp.ucl.ac.be/public/member/38
-        photo: /assets/images/team/olivier-mattelaer.jpg
-      - name: Valentin Durupt
-        role: Quantum information
+  - name: "Stefano Frixione"
+    role: "MC@NLO matching & FKS subtraction"
+    affiliations: ["CERN"]
+    url: "https://th-dep.web.cern.ch/roster/frixione-stefano"
+    photo: "/assets/images/team/stefano-frixione.jpg"
 
-  - name: Heidelberg University
-    location: Heidelberg, Germany
-    members:
-      - name: Tilman Plehn
-        role: ML methods for event generation
-        url: https://www.thphys.uni-heidelberg.de/~plehn/
-        photo: /assets/images/team/tilman-plehn.jpg
-      - name: Zenny Wettersten
-        role: Reweighting module (MadtRex)
+  - name: "Theo Heimel"
+    role: "MadNIS & MadSpace"
+    affiliations: ["CP3, UCLouvain"]
+    url: "https://theoheimel.com/"
+    photo: "/assets/images/team/theo-heimel.png"
 
-  - name: IFJ PAN
-    location: Krakow, Poland
-    members:
-      - name: Richard Ruiz
-        role: Polarised samples & effective vector-boson approximation
-        url: https://th.ifj.edu.pl/rruiz/
-        photo: /assets/images/team/richard-ruiz.png
+  - name: "Valentin Hirschi"
+    role: "Loop amplitudes (MadLoop) & (py)AmpliCol"
+    affiliations: ["Bern University"]
+    url: "https://www.itp.unibe.ch/about_us/people/people/index_eng.html?id=248"
+    photo: "/assets/images/team/valentin-hirschi.jpg"
 
-  - name: LPTHE
-    location: Paris, France
-    members:
-      - name: Hua-Sheng Shao
-        role: Quarkonia & ultra-peripheral collisions
-        url: http://www.lpthe.jussieu.fr/~hshao/
-        photo: /assets/images/team/hua-sheng-shao.jpg
-      - name: Luca Maxia
-        role: Quarkonia, leptonia & ultra-peripheral collisions
-      - name: Lukas Simon
-        role: Quarkonia, leptonia & ultra-peripheral collisions
+  - name: "Lenart Jerala"
+    role: "Electroweak Sudakov logarithms"
+    affiliations: ["Jožef Stefan Institute"]
 
-  - name: Lund University
-    location: Lund, Sweden
-    members:
-      - name: Rikkert Frederix
-        role: MC@NLO, FxFx & (py)AmpliCol
-        url: https://www.particle-nuclear.lu.se/rikkert-frederix
-        photo: /assets/images/team/rikkert-frederix.webp
-      - name: Timea Vitos
-        role: (py)AmpliCol & high-multiplicity generation
-        url: https://www.lunduniversity.lu.se/lucat/user/e1d79104e305b7208704a70b77dbc483
-        photo: /assets/images/team/timea-vitos.webp
+  - name: "Fabio Maltoni"
+    role: "Original developer & scientific lead"
+    affiliations: ["CP3, UCLouvain", "Bologna University"]
+    url: "https://cp3.irmp.ucl.ac.be/public/member/41"
+    photo: "/assets/images/team/fabio-maltoni.jpg"
 
-  - name: Milan University
-    location: Milan, Italy
-    members:
-      - name: Ramon Winterhalder
-        role: MadNIS, MadSpace & ML methods
-        url: https://www.rpwinterhalder.com/
-        photo: /assets/images/team/ramon-winterhalder.jpg
-      - name: Marco Zaro
-        role: NLO electroweak corrections & MadSTR
-        url: https://pcteserver.mi.infn.it/~mzaro/index.html
-        photo: /assets/images/team/marco-zaro.png
+  - name: "Daniele Massaro"
+    role: "GPU acceleration (MadMatrix)"
+    affiliations: ["CERN"]
+    url: "https://github.com/Qubitol"
+    photo: "/assets/images/team/daniele-massaro.png"
 
-  - name: University of Illinois
-    location: Urbana-Champaign, USA
-    members:
-      - name: Tim Stelzer
-        role: Original author (MadGraph/MadEvent)
-        url: https://physics.illinois.edu/people/directory/profile/tstelzer
+  - name: "Olivier Mattelaer"
+    role: "Principal maintainer, loop-induced processes"
+    affiliations: ["CP3, UCLouvain"]
+    url: "https://cp3.irmp.ucl.ac.be/public/member/38"
+    photo: "/assets/images/team/olivier-mattelaer.jpg"
 
-  - name: University of Turin
-    location: Turin, Italy
-    members:
-      - name: Paolo Torrielli
-        role: NLO matching (MC@NLO)
+  - name: "Kentarou Mawatari"
+    role: "Gauge choices in amplitudes"
+    affiliations: ["Iwate University"]
+    url: "https://www.se.iwate-u.ac.jp/en/teacher/mawatari-kentarou/"
 
-  - name: Iwate University
-    location: Morioka, Japan
-    members:
-      - name: Kentarou Mawatari
-        role: Gauge choices in amplitudes
-        url: https://www.se.iwate-u.ac.jp/en/teacher/mawatari-kentarou/
+  - name: "Luca Maxia"
+    role: "Quarkonia, leptonia & ultra-peripheral collisions"
+    affiliations: ["LPTHE"]
 
-  - name: Aristotle University of Thessaloniki
-    location: Thessaloniki, Greece
-    members:
-      - name: Spyros Argyropoulos
-        role: Spin-density formalism (MadSpin)
-        url: https://sargyrop.web.cern.ch/
+  - name: "Davide Pagani"
+    role: "NLO electroweak corrections"
+    affiliations: ["Bologna University"]
+    url: "https://www.unibo.it/sitoweb/davide.pagani5/en"
+    photo: "/assets/images/team/davide-pagani.png"
 
-  - name: Jožef Stefan Institute
-    location: Ljubljana, Slovenia
-    members:
-      - name: Lenart Jerala
-        role: Electroweak Sudakov logarithms
+  - name: "Tilman Plehn"
+    role: "ML methods for event generation"
+    affiliations: ["Heidelberg University"]
+    url: "https://www.thphys.uni-heidelberg.de/~plehn/"
+    photo: "/assets/images/team/tilman-plehn.jpg"
+
+  - name: "Stefan Roiser"
+    role: "GPU/vector-CPU reengineering"
+    affiliations: ["CERN"]
+    url: "https://hepsoftwarefoundation.org/profiles/stefan_roiser.html"
+    photo: "/assets/images/team/stefan-roiser.jpg"
+
+  - name: "Richard Ruiz"
+    role: "Polarised samples & effective vector-boson approximation"
+    affiliations: ["IFJ PAN"]
+    url: "https://th.ifj.edu.pl/rruiz/"
+    photo: "/assets/images/team/richard-ruiz.png"
+
+  - name: "Hua-Sheng Shao"
+    role: "Quarkonia & ultra-peripheral collisions"
+    affiliations: ["LPTHE"]
+    url: "http://www.lpthe.jussieu.fr/~hshao/"
+    photo: "/assets/images/team/hua-sheng-shao.jpg"
+
+  - name: "Lukas Simon"
+    role: "Quarkonia, leptonia & ultra-peripheral collisions"
+    affiliations: ["LPTHE"]
+
+  - name: "Tim Stelzer"
+    role: "Original author (MadGraph/MadEvent)"
+    affiliations: ["University of Illinois"]
+    url: "https://physics.illinois.edu/people/directory/profile/tstelzer"
+
+  - name: "František Stloukal"
+    role: "Mixed-precision & performance (MadMatrix)"
+    affiliations: ["CERN"]
+
+  - name: "Paolo Torrielli"
+    role: "NLO matching (MC@NLO)"
+    affiliations: ["University of Turin"]
+
+  - name: "Andrea Valassi"
+    role: "Data-parallel matrix elements (MadMatrix)"
+    affiliations: ["CERN"]
+
+  - name: "Timea Vitos"
+    role: "(py)AmpliCol & high-multiplicity generation"
+    affiliations: ["Lund University"]
+    url: "https://www.lunduniversity.lu.se/lucat/user/e1d79104e305b7208704a70b77dbc483"
+    photo: "/assets/images/team/timea-vitos.webp"
+
+  - name: "Zenny Wettersten"
+    role: "Reweighting module (MadtRex)"
+    affiliations: ["Heidelberg University"]
+
+  - name: "Ramon Winterhalder"
+    role: "MadNIS, MadSpace & ML methods"
+    affiliations: ["Milan University"]
+    url: "https://www.rpwinterhalder.com/"
+    photo: "/assets/images/team/ramon-winterhalder.jpg"
+
+  - name: "Marco Zaro"
+    role: "NLO electroweak corrections & MadSTR"
+    affiliations: ["Milan University"]
+    url: "https://pcteserver.mi.infn.it/~mzaro/index.html"
+    photo: "/assets/images/team/marco-zaro.png"
