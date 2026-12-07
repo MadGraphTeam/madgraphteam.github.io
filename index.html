@@ -64,6 +64,13 @@ title: MadGraph Collaboration
         MadGraph7 rebuilds the core of the generator around modern hardware and machine
         learning, while keeping the physics and the familiar workflow intact.
       </p>
+      <p class="section-lead" style="margin-top: 1rem;">
+        {% if site.mg7_paper_url and site.mg7_paper_url != "" %}
+        <a href="{{ site.mg7_paper_url }}" target="_blank" rel="noopener noreferrer">Read the MadGraph7 paper &rarr;</a>
+        {% else %}
+        <a href="{{ '/publications/' | relative_url }}">Read the MadGraph7 paper &rarr;</a>
+        {% endif %}
+      </p>
     </div>
 
     <div class="nf-grid">
@@ -349,8 +356,8 @@ title: MadGraph Collaboration
 <!-- CTA -->
 <section class="cta-banner">
   <div class="container">
-    <h2>Ready to get started?</h2>
-    <p>Install MadGraph7 and follow the documentation to run your first simulation.</p>
+    <h2>Install MadGraph7</h2>
+    <p>Follow the documentation to run your first simulation.</p>
     <div class="cta-actions">
       <a href="{{ site.docs_url }}" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
         Read the documentation

@@ -14,6 +14,10 @@ institutions:
         role: NLO electroweak corrections
         url: https://www.unibo.it/sitoweb/davide.pagani5/en
         photo: /assets/images/team/davide-pagani.png
+      - name: Fabio Maltoni
+        role: Original developer & scientific lead
+        url: https://cp3.irmp.ucl.ac.be/public/member/41
+        photo: /assets/images/team/fabio-maltoni.jpg
 
   - name: CERN
     location: Geneva, Switzerland
@@ -75,7 +79,7 @@ institutions:
     location: Paris, France
     members:
       - name: Hua-Sheng Shao
-        role: Quarkonium production automation
+        role: Quarkonia & ultra-peripheral collisions
         url: http://www.lpthe.jussieu.fr/~hshao/
         photo: /assets/images/team/hua-sheng-shao.jpg
       - name: Luca Maxia
@@ -87,7 +91,7 @@ institutions:
     location: Lund, Sweden
     members:
       - name: Rikkert Frederix
-        role: (py)AmpliCol & FxFx merging
+        role: MC@NLO, FxFx & (py)AmpliCol
         url: https://www.particle-nuclear.lu.se/rikkert-frederix
         photo: /assets/images/team/rikkert-frederix.webp
       - name: Timea Vitos
@@ -103,7 +107,7 @@ institutions:
         url: https://www.rpwinterhalder.com/
         photo: /assets/images/team/ramon-winterhalder.jpg
       - name: Marco Zaro
-        role: NLO electroweak corrections automation
+        role: NLO electroweak corrections & MadSTR
         url: https://pcteserver.mi.infn.it/~mzaro/index.html
         photo: /assets/images/team/marco-zaro.png
 
