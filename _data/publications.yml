@@ -96,6 +96,14 @@ contributing:
     doi: ""
     note: "Submitted"
 
+  - title: "Automated computation of spin-density matrices and quantum observables for collider physics"
+    authors: "V. Durupt, F. Maltoni, O. Mattelaer"
+    journal: ""
+    year: 2025
+    arxiv: "2510.17730"
+    doi: ""
+    note: "Submitted"
+
   - title: "Data-parallel leading-order event generation in MadGraph5_aMC@NLO"
     authors: "S. Hageböck, D. Massaro, O. Mattelaer, S. Roiser, A. Valassi, Z. Wettersten"
     journal: ""
