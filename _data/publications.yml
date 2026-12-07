@@ -121,14 +121,6 @@ external:
     doi: "10.1016/j.cpc.2014.04.012"
     note: ""
 
-  - title: "OpenLoops 2"
-    authors: "F. Buccioni, J.-N. Lang, J. M. Lindert, P. Maierhöfer, S. Pozzorini, H. Zhang, M. F. Zoller"
-    journal: "Eur. Phys. J. C 79 (2019) 866"
-    year: 2019
-    arxiv: "1907.13071"
-    doi: "10.1140/epjc/s10052-019-7306-2"
-    note: ""
-
   - title: "Herwig 7.0 / Herwig++ 3.0 release note"
     authors: "J. Bellm, S. Gieseke, D. Grellscheid, S. Plätzer et al."
     journal: "Eur. Phys. J. C 76 (2016) 196"
