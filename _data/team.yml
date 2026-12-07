@@ -3,7 +3,7 @@ institutions:
     location: Bern, Switzerland
     members:
       - name: Valentin Hirschi
-        role: Loop amplitude automation (MadLoop)
+        role: Loop amplitudes (MadLoop) & pyAmpliCol
         url: https://www.itp.unibe.ch/about_us/people/people/index_eng.html?id=248
         photo: /assets/images/team/valentin-hirschi.jpg
 
@@ -23,7 +23,7 @@ institutions:
         url: https://th-dep.web.cern.ch/roster/frixione-stefano
         photo: /assets/images/team/stefano-frixione.jpg
       - name: Daniele Massaro
-        role: GPU acceleration (CUDACPP)
+        role: GPU acceleration (MadMatrix)
         url: https://github.com/Qubitol
         photo: /assets/images/team/daniele-massaro.png
       - name: Stefan Roiser
@@ -31,7 +31,7 @@ institutions:
         url: https://hepsoftwarefoundation.org/profiles/stefan_roiser.html
         photo: /assets/images/team/stefan-roiser.jpg
       - name: Andrea Valassi
-        role: Data-parallel matrix elements (CUDACPP)
+        role: Data-parallel matrix elements (MadMatrix)
       - name: František Stloukal
         role: Mixed-precision & performance (MadMatrix)
 
