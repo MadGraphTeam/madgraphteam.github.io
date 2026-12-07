@@ -903,13 +903,6 @@ a.nf-card {
   &:hover { color: var(--accent); border-color: var(--accent-line); background: var(--accent-soft); text-decoration: none; }
 }
 
-.team-edit-note {
-  margin-top: 2rem;
-  text-align: center;
-  font-size: 0.85rem;
-  color: var(--muted);
-  code { font-size: 0.8rem; }
-}
 .person-name { font-weight: 600; font-size: 0.95rem; color: var(--text); line-height: 1.25; }
 .person-role,
 .person-affil {

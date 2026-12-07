@@ -35,9 +35,3 @@ subtitle: An international collaboration of particle physicists advancing Monte 
   </div>
   {% endfor %}
 </div>
-
-<p class="team-edit-note">
-  Missing someone, or is your entry out of date?
-  Edit <a href="{{ site.site_repo_url }}/edit/main/_data/team.yml" target="_blank" rel="noopener noreferrer"><code>_data/team.yml</code></a>
-  and open a pull request on GitHub.
-</p>

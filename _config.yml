@@ -40,7 +40,6 @@ mirror_ucl:     "https://madgraph.phys.ucl.ac.be"              # download mirror
 # MadGraph7 links
 mg7_github_url:   "https://github.com/MadGraphTeam/MadGraph7"
 mg7_issues_url:   "https://github.com/MadGraphTeam/MadGraph7/issues"
-site_repo_url:    "https://github.com/MadGraphTeam/madgraphteam.github.io"   # source of this website
 madboard_url:     "https://github.com/MadGraphTeam/MadBoard"
 madagents_url:    "https://github.com/MadGraphTeam/MadAgents"
 mg7_paper_url:    ""   # TODO: arXiv link for "Physics simulations with MadGraph7" once available
