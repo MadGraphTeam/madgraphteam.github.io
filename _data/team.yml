@@ -68,8 +68,8 @@ people:
 
   - name: "Davide Pagani"
     role: "NLO electroweak corrections"
-    affiliations: ["Bologna University"]
-    url: "https://www.unibo.it/sitoweb/davide.pagani5/en"
+    affiliations: ["INFN Bologna"]
+    url: "https://www.unibo.it/sitoweb/davide.pagani5"
     photo: "/assets/images/team/davide-pagani.png"
 
   - name: "Tilman Plehn"
