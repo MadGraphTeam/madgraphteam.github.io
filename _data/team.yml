@@ -30,6 +30,10 @@ institutions:
         role: GPU/vector-CPU reengineering
         url: https://hepsoftwarefoundation.org/profiles/stefan_roiser.html
         photo: /assets/images/team/stefan-roiser.jpg
+      - name: Andrea Valassi
+        role: Data-parallel matrix elements (CUDACPP)
+      - name: František Stloukal
+        role: Mixed-precision & performance (MadMatrix)
 
   - name: CP3, UCLouvain
     location: Louvain-la-Neuve, Belgium
@@ -46,6 +50,8 @@ institutions:
         role: Principal maintainer, loop-induced processes
         url: https://cp3.irmp.ucl.ac.be/public/member/38
         photo: /assets/images/team/olivier-mattelaer.jpg
+      - name: Valentin Durupt
+        role: Quantum information
 
   - name: Heidelberg University
     location: Heidelberg, Germany
@@ -54,6 +60,8 @@ institutions:
         role: ML methods for event generation
         url: https://www.thphys.uni-heidelberg.de/~plehn/
         photo: /assets/images/team/tilman-plehn.jpg
+      - name: Zenny Wettersten
+        role: Reweighting module (MadtRex)
 
   - name: IFJ PAN
     location: Krakow, Poland
@@ -70,6 +78,10 @@ institutions:
         role: Quarkonium production automation
         url: http://www.lpthe.jussieu.fr/~hshao/
         photo: /assets/images/team/hua-sheng-shao.jpg
+      - name: Luca Maxia
+        role: Quarkonia, leptonia & ultra-peripheral collisions
+      - name: Lukas Simon
+        role: Quarkonia, leptonia & ultra-peripheral collisions
 
   - name: Lund University
     location: Lund, Sweden
@@ -79,7 +91,7 @@ institutions:
         url: https://www.particle-nuclear.lu.se/rikkert-frederix
         photo: /assets/images/team/rikkert-frederix.webp
       - name: Timea Vitos
-        role: EW Sudakov logarithms & multi-parton event generation
+        role: pyAmpliCol & high-multiplicity generation
         url: https://www.lunduniversity.lu.se/lucat/user/e1d79104e305b7208704a70b77dbc483
         photo: /assets/images/team/timea-vitos.webp
 
@@ -94,3 +106,36 @@ institutions:
         role: NLO electroweak corrections automation
         url: https://pcteserver.mi.infn.it/~mzaro/index.html
         photo: /assets/images/team/marco-zaro.png
+
+  - name: University of Illinois
+    location: Urbana-Champaign, USA
+    members:
+      - name: Tim Stelzer
+        role: Original author (MadGraph/MadEvent)
+        url: https://physics.illinois.edu/people/directory/profile/tstelzer
+
+  - name: University of Turin
+    location: Turin, Italy
+    members:
+      - name: Paolo Torrielli
+        role: NLO matching (MC@NLO)
+
+  - name: Iwate University
+    location: Morioka, Japan
+    members:
+      - name: Kentarou Mawatari
+        role: Gauge choices in amplitudes
+        url: https://www.se.iwate-u.ac.jp/en/teacher/mawatari-kentarou/
+
+  - name: Aristotle University of Thessaloniki
+    location: Thessaloniki, Greece
+    members:
+      - name: Spyros Argyropoulos
+        role: Spin-density formalism (MadSpin)
+        url: https://sargyrop.web.cern.ch/
+
+  - name: Jožef Stefan Institute
+    location: Ljubljana, Slovenia
+    members:
+      - name: Lenart Jerala
+        role: Electroweak Sudakov logarithms

@@ -681,7 +681,7 @@ a.nf-card {
 
 // Legacy / older-versions note
 .legacy-note {
-  max-width: 760px;
+  max-width: 960px;
   margin: 2.75rem auto 0;
   padding: 1.1rem 1.35rem;
   background: var(--surface);
@@ -717,7 +717,7 @@ a.nf-card {
   display: flex;
   flex-wrap: wrap;
   gap: 1.1rem;
-  max-width: 760px;     /* must match .legacy-note */
+  max-width: 960px;     /* must match .legacy-note */
   margin: 0 auto;       /* centers the row */
 }
 
