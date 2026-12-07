@@ -17,7 +17,7 @@ subtitle: Papers by and for the MadGraph collaboration.
 
   <div class="pub-tab-panel active" id="tab-main" role="tabpanel">
     <div class="publications-list">
-      {% assign pubs_main = site.data.publications.main | sort: 'year' | reverse %}
+      {% assign pubs_main = site.data.publications.main %}
       {% for pub in pubs_main %}
       <article class="publication-item" {% if pub.arxiv != '' %}id="pub-{{ pub.arxiv | replace: '/', '-' }}"{% endif %}>
         <div class="pub-header">
@@ -48,7 +48,7 @@ subtitle: Papers by and for the MadGraph collaboration.
 
   <div class="pub-tab-panel" id="tab-contributing" role="tabpanel">
     <div class="publications-list">
-      {% assign pubs_contributing = site.data.publications.contributing | sort: 'year' | reverse %}
+      {% assign pubs_contributing = site.data.publications.contributing %}
       {% for pub in pubs_contributing %}
       <article class="publication-item" {% if pub.arxiv != '' %}id="pub-{{ pub.arxiv | replace: '/', '-' }}"{% endif %}>
         <div class="pub-header">
@@ -79,7 +79,7 @@ subtitle: Papers by and for the MadGraph collaboration.
 
   <div class="pub-tab-panel" id="tab-external" role="tabpanel">
     <div class="publications-list">
-      {% assign pubs_external = site.data.publications.external | sort: 'year' | reverse %}
+      {% assign pubs_external = site.data.publications.external %}
       {% for pub in pubs_external %}
       <article class="publication-item" {% if pub.arxiv != '' %}id="pub-{{ pub.arxiv | replace: '/', '-' }}"{% endif %}>
         <div class="pub-header">

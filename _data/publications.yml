@@ -7,20 +7,20 @@ main:
     doi: ""
     note: "In preparation"
 
-  - title: "The automated computation of tree-level and next-to-leading order differential cross sections, and their matching to parton showers"
-    authors: "J. Alwall, R. Frederix, S. Frixione, V. Hirschi, F. Maltoni, O. Mattelaer, H.-S. Shao, T. Stelzer, P. Torrielli, M. Zaro"
-    journal: "JHEP 07 (2014) 079"
-    year: 2014
-    arxiv: "1405.0301"
-    doi: "10.1007/JHEP07(2014)079"
-    note: ""
-
   - title: "The automation of next-to-leading order electroweak calculations"
     authors: "R. Frederix, S. Frixione, V. Hirschi, D. Pagani, H.-S. Shao, M. Zaro"
     journal: "JHEP 07 (2018) 185"
     year: 2018
     arxiv: "1804.10017"
     doi: "10.1007/JHEP07(2018)185"
+    note: ""
+
+  - title: "The automated computation of tree-level and next-to-leading order differential cross sections, and their matching to parton showers"
+    authors: "J. Alwall, R. Frederix, S. Frixione, V. Hirschi, F. Maltoni, O. Mattelaer, H.-S. Shao, T. Stelzer, P. Torrielli, M. Zaro"
+    journal: "JHEP 07 (2014) 079"
+    year: 2014
+    arxiv: "1405.0301"
+    doi: "10.1007/JHEP07(2014)079"
     note: ""
 
   - title: "MadGraph 5: Going Beyond"
@@ -56,19 +56,11 @@ main:
     note: ""
 
 contributing:
-  - title: "Event generation with exponential scaling in multiplicity using AmpliCol"
-    authors: "R. Frederix, T. Vitos"
+  - title: "MadNIS, Ready for Production at LO"
+    authors: "T. Heimel, O. Mattelaer, D. Massaro, R. Winterhalder"
     journal: ""
     year: 2026
-    arxiv: "2601.19483"
-    doi: ""
-    note: "Submitted"
-
-  - title: "Leading-colour-based unweighted event generation for multi-parton tree-level processes"
-    authors: "R. Frederix, T. Vitos"
-    journal: ""
-    year: 2024
-    arxiv: "2409.12128"
+    arxiv: "2610.17177"
     doi: ""
     note: "Submitted"
 
@@ -80,6 +72,22 @@ contributing:
     doi: ""
     note: "Submitted"
 
+  - title: "MadAgents"
+    authors: "T. Plehn, D. Schiller, N. Schmal"
+    journal: ""
+    year: 2026
+    arxiv: "2601.21015"
+    doi: ""
+    note: "Submitted"
+
+  - title: "Event generation with exponential scaling in multiplicity using AmpliCol"
+    authors: "R. Frederix, T. Vitos"
+    journal: ""
+    year: 2026
+    arxiv: "2601.19483"
+    doi: ""
+    note: "Submitted"
+
   - title: "Data-parallel leading-order event generation in MadGraph5_aMC@NLO"
     authors: "S. Hageböck, D. Massaro, O. Mattelaer, S. Roiser, A. Valassi, Z. Wettersten"
     journal: ""
@@ -88,11 +96,11 @@ contributing:
     doi: ""
     note: "Submitted"
 
-  - title: "MadNIS, Ready for Production at LO"
-    authors: "T. Heimel, O. Mattelaer, D. Massaro, R. Winterhalder"
+  - title: "Leading-colour-based unweighted event generation for multi-parton tree-level processes"
+    authors: "R. Frederix, T. Vitos"
     journal: ""
-    year: 2026
-    arxiv: "2610.17177"
+    year: 2024
+    arxiv: "2409.12128"
     doi: ""
     note: "Submitted"
 
@@ -112,14 +120,6 @@ contributing:
     doi: "10.21468/SciPostPhys.15.4.141"
     note: ""
 
-  - title: "MadAgents"
-    authors: "T. Plehn, D. Schiller, N. Schmal"
-    journal: ""
-    year: 2026
-    arxiv: "2601.21015"
-    doi: ""
-    note: "Submitted"
-
   - title: "Automated event generation for loop-induced processes"
     authors: "V. Hirschi, O. Mattelaer"
     journal: "JHEP 10 (2015) 146"
@@ -129,14 +129,6 @@ contributing:
     note: ""
 
 external:
-  - title: "FeynRules 2.0 — A complete toolbox for tree-level phenomenology"
-    authors: "A. Alloul, N. D. Christensen, C. Degrande, C. Duhr, B. Fuks"
-    journal: "Comput. Phys. Commun. 185 (2014) 2250"
-    year: 2014
-    arxiv: "1310.1921"
-    doi: "10.1016/j.cpc.2014.04.012"
-    note: ""
-
   - title: "Herwig 7.0 / Herwig++ 3.0 release note"
     authors: "J. Bellm, S. Gieseke, D. Grellscheid, S. Plätzer et al."
     journal: "Eur. Phys. J. C 76 (2016) 196"
@@ -161,12 +153,12 @@ external:
     doi: "10.1016/j.cpc.2015.01.024"
     note: ""
 
-  - title: "FastJet user manual"
-    authors: "M. Cacciari, G. P. Salam, G. Soyez"
-    journal: "Eur. Phys. J. C 72 (2012) 1896"
-    year: 2012
-    arxiv: "1111.6097"
-    doi: "10.1140/epjc/s10052-012-1896-2"
+  - title: "FeynRules 2.0 — A complete toolbox for tree-level phenomenology"
+    authors: "A. Alloul, N. D. Christensen, C. Degrande, C. Duhr, B. Fuks"
+    journal: "Comput. Phys. Commun. 185 (2014) 2250"
+    year: 2014
+    arxiv: "1310.1921"
+    doi: "10.1016/j.cpc.2014.04.012"
     note: ""
 
   - title: "MadAnalysis 5, a user-friendly framework for collider phenomenology"
@@ -175,4 +167,12 @@ external:
     year: 2013
     arxiv: "1206.1599"
     doi: "10.1016/j.cpc.2012.09.009"
+    note: ""
+
+  - title: "FastJet user manual"
+    authors: "M. Cacciari, G. P. Salam, G. Soyez"
+    journal: "Eur. Phys. J. C 72 (2012) 1896"
+    year: 2012
+    arxiv: "1111.6097"
+    doi: "10.1140/epjc/s10052-012-1896-2"
     note: ""
