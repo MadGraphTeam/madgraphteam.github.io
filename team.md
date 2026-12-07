@@ -5,7 +5,6 @@ subtitle: An international collaboration of particle physicists advancing Monte 
 ---
 
 {% assign people = site.data.team.people %}
-{% assign link_keys = "url,inspire" | split: "," %}
 <div class="people-grid">
   {% for person in people %}
   <div class="person-card">
@@ -19,27 +18,19 @@ subtitle: An international collaboration of particle physicists advancing Monte 
       <div class="person-name">{{ person.name }}</div>
       <div class="person-role">{{ person.role }}</div>
       <div class="person-affil">{{ person.affiliations | join: ' · ' }}</div>
-      {% assign has_links = false %}
-      {% for key in link_keys %}{% if person[key] %}{% assign has_links = true %}{% endif %}{% endfor %}
-      {% if has_links %}
+      {% capture inspire_search %}https://inspirehep.net/authors?q={{ person.name | url_encode }}{% endcapture %}
+      {% assign inspire_href = person.inspire | default: inspire_search %}
       <div class="person-links">
-        {% for key in link_keys %}
-        {% assign href = person[key] %}
-        {% if href %}
-        {% case key %}
-          {% when "url" %}{% assign label = "Website" %}
-          {% when "inspire" %}{% assign label = "INSPIRE" %}
-        {% endcase %}
-        <a class="person-link" href="{{ href }}" target="_blank" rel="noopener noreferrer" title="{{ label }}" aria-label="{{ person.name }}: {{ label }}">
-          {% case key %}
-          {% when "url" %}<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M10 21v-6h4v6"/></svg>
-          {% when "inspire" %}<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h5"/><path d="M8 13h8M8 17h6"/></svg>
-          {% endcase %}
+        {% if person.url %}
+        <a class="person-link" href="{{ person.url }}" target="_blank" rel="noopener noreferrer" title="Website" aria-label="{{ person.name }}: website">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M10 21v-6h4v6"/></svg>
         </a>
         {% endif %}
-        {% endfor %}
+        <a class="person-link" href="{{ inspire_href }}" target="_blank" rel="noopener noreferrer" title="INSPIRE" aria-label="{{ person.name }}: INSPIRE profile">
+          <!-- INSPIRE icon from Academicons (SIL OFL 1.1) -->
+          <svg width="13" height="13" viewBox="0 0 512 512" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M32 32v448h448V32Zm77.67 79.68a34.08 34.08 0 0 1 34.08 34.07 34.08 34.08 0 0 1-34.08 34.08 34.08 34.08 0 0 1-34.07-34.08 34.08 34.08 0 0 1 34.07-34.07Zm76.17 9.02 64.18.16 116.23 187.26V120.7h59.13v280.62h-61.15L247.98 215.91v185.41h-62.14ZM78.6 203.88h62.14v197.44H78.6Z"/></svg>
+        </a>
       </div>
-      {% endif %}
     </div>
   </div>
   {% endfor %}

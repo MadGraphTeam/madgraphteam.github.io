@@ -2,110 +2,130 @@
 # Keep this list sorted alphabetically by surname: the page shows it in file order.
 # affiliations: list the primary affiliation first.
 # photo is optional; without a photo the card shows the person's initials.
-# Optional links, each shown as a small icon on the card:
-#   url (personal or institutional website) and inspire (INSPIRE author profile).
-#   Give full URLs, e.g. inspire: "https://inspirehep.net/authors/1234567".
+# Links are shown as small icons on the card:
+#   url (optional): personal or institutional website (house icon).
+#   inspire: INSPIRE author profile, e.g. "https://inspirehep.net/authors/1234567".
+#   Without inspire, the INSPIRE icon links to an author search for the person's name.
 people:
   - name: "Spyros Argyropoulos"
     role: "Spin-density formalism (MadSpin)"
     affiliations: ["Aristotle University of Thessaloniki"]
     url: "https://sargyrop.web.cern.ch/"
+    inspire: "https://inspirehep.net/authors/1079164"
 
   - name: "Valentin Durupt"
     role: "Quantum information"
     affiliations: ["CP3, UCLouvain"]
+    inspire: "https://inspirehep.net/authors/3071256"
 
   - name: "Rikkert Frederix"
     role: "MC@NLO, FxFx & (py)AmpliCol"
     affiliations: ["Lund University"]
     url: "https://www.particle-nuclear.lu.se/rikkert-frederix"
+    inspire: "https://inspirehep.net/authors/1040388"
     photo: "/assets/images/team/rikkert-frederix.webp"
 
   - name: "Stefano Frixione"
     role: "Original developer of MC@NLO, FKS, NLO merging, and spin correlations"
     affiliations: ["CERN"]
     url: "https://th-dep.web.cern.ch/roster/frixione-stefano"
+    inspire: "https://inspirehep.net/authors/1009385"
 
   - name: "Theo Heimel"
     role: "MadNIS & MadSpace"
     affiliations: ["CP3, UCLouvain"]
     url: "https://theoheimel.com/"
+    inspire: "https://inspirehep.net/authors/2838330"
     photo: "/assets/images/team/theo-heimel.png"
 
   - name: "Valentin Hirschi"
     role: "Loop amplitudes (MadLoop) & (py)AmpliCol"
     affiliations: ["Bern University"]
     url: "https://www.itp.unibe.ch/about_us/people/people/index_eng.html?id=248"
+    inspire: "https://inspirehep.net/authors/1074931"
     photo: "/assets/images/team/valentin-hirschi.jpg"
 
   - name: "Lenart Jerala"
     role: "Electroweak Sudakov logarithms"
     affiliations: ["Jožef Stefan Institute"]
+    inspire: "https://inspirehep.net/authors/3109237"
 
   - name: "Fabio Maltoni"
     role: "Original developer & scientific lead"
     affiliations: ["CP3, UCLouvain", "Bologna University"]
     url: "https://cp3.irmp.ucl.ac.be/public/member/41"
+    inspire: "https://inspirehep.net/authors/999053"
     photo: "/assets/images/team/fabio-maltoni.jpg"
 
   - name: "Daniele Massaro"
     role: "Hardware acceleration (MadMatrix)"
     affiliations: ["CERN"]
+    inspire: "https://inspirehep.net/authors/2029009"
     photo: "/assets/images/team/daniele-massaro.png"
 
   - name: "Olivier Mattelaer"
     role: "Principal maintainer, loop-induced processes"
     affiliations: ["CP3, UCLouvain"]
     url: "https://cp3.irmp.ucl.ac.be/public/member/38"
+    inspire: "https://inspirehep.net/authors/1065036"
     photo: "/assets/images/team/olivier-mattelaer.jpg"
 
   - name: "Kentarou Mawatari"
     role: "Gauge choices in amplitudes"
     affiliations: ["Iwate University"]
     url: "https://www.se.iwate-u.ac.jp/en/teacher/mawatari-kentarou/"
+    inspire: "https://inspirehep.net/authors/998210"
 
   - name: "Luca Maxia"
     role: "Quarkonia, leptonia & ultra-peripheral collisions"
     affiliations: ["LPTHE"]
+    inspire: "https://inspirehep.net/authors/2771634"
 
   - name: "Davide Pagani"
     role: "NLO electroweak corrections"
     affiliations: ["INFN Bologna"]
     url: "https://www.unibo.it/sitoweb/davide.pagani5"
+    inspire: "https://inspirehep.net/authors/1274353"
     photo: "/assets/images/team/davide-pagani.png"
 
   - name: "Tilman Plehn"
     role: "ML methods for event generation"
     affiliations: ["Heidelberg University"]
     url: "https://www.thphys.uni-heidelberg.de/~plehn/"
+    inspire: "https://inspirehep.net/authors/993181"
     photo: "/assets/images/team/tilman-plehn.jpg"
 
   - name: "Stefan Roiser"
     role: "GPU/vector-CPU reengineering"
     affiliations: ["CERN"]
     url: "https://hepsoftwarefoundation.org/profiles/stefan_roiser.html"
+    inspire: "https://inspirehep.net/authors/1020499"
     photo: "/assets/images/team/stefan-roiser.jpg"
 
   - name: "Richard Ruiz"
     role: "Polarised samples & effective vector-boson approximation"
     affiliations: ["IFJ PAN"]
     url: "https://th.ifj.edu.pl/rruiz/"
+    inspire: "https://inspirehep.net/authors/1054727"
     photo: "/assets/images/team/richard-ruiz.png"
 
   - name: "Hua-Sheng Shao"
     role: "Quarkonia & ultra-peripheral collisions"
     affiliations: ["LPTHE"]
     url: "http://www.lpthe.jussieu.fr/~hshao/"
+    inspire: "https://inspirehep.net/authors/1077844"
     photo: "/assets/images/team/hua-sheng-shao.jpg"
 
   - name: "Lukas Simon"
     role: "Quarkonia, leptonia & ultra-peripheral collisions"
     affiliations: ["LPTHE"]
+    inspire: "https://inspirehep.net/authors/1760366"
 
   - name: "Tim Stelzer"
     role: "Original author (MadGraph/MadEvent)"
     affiliations: ["University of Illinois"]
     url: "https://physics.illinois.edu/people/directory/profile/tstelzer"
+    inspire: "https://inspirehep.net/authors/987584"
 
   - name: "František Stloukal"
     role: "Mixed-precision & performance (MadMatrix)"
@@ -114,29 +134,35 @@ people:
   - name: "Paolo Torrielli"
     role: "NLO matching (MC@NLO)"
     affiliations: ["University of Turin"]
+    inspire: "https://inspirehep.net/authors/1069198"
 
   - name: "Andrea Valassi"
     role: "Data-parallel matrix elements (MadMatrix)"
     affiliations: ["CERN"]
+    inspire: "https://inspirehep.net/authors/985100"
 
   - name: "Timea Vitos"
     role: "(py)AmpliCol & high-multiplicity generation"
     affiliations: ["Lund University"]
     url: "https://www.lunduniversity.lu.se/lucat/user/e1d79104e305b7208704a70b77dbc483"
+    inspire: "https://inspirehep.net/authors/1844540"
     photo: "/assets/images/team/timea-vitos.webp"
 
   - name: "Zenny Wettersten"
     role: "Reweighting module (MadtRex)"
     affiliations: ["Heidelberg University"]
+    inspire: "https://inspirehep.net/authors/3214834"
 
   - name: "Ramon Winterhalder"
     role: "MadNIS, MadSpace & ML methods"
     affiliations: ["Milan University"]
     url: "https://www.rpwinterhalder.com/"
+    inspire: "https://inspirehep.net/authors/1794691"
     photo: "/assets/images/team/ramon-winterhalder.jpg"
 
   - name: "Marco Zaro"
     role: "NLO electroweak corrections & MadSTR"
     affiliations: ["Milan University"]
     url: "https://pcteserver.mi.infn.it/~mzaro/index.html"
+    inspire: "https://inspirehep.net/authors/1065776"
     photo: "/assets/images/team/marco-zaro.png"
