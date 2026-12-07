@@ -19,10 +19,9 @@ people:
     photo: "/assets/images/team/rikkert-frederix.webp"
 
   - name: "Stefano Frixione"
-    role: "MC@NLO matching & FKS subtraction"
+    role: "Original developer of MC@NLO, FKS, NLO merging, and spin correlations"
     affiliations: ["CERN"]
     url: "https://th-dep.web.cern.ch/roster/frixione-stefano"
-    photo: "/assets/images/team/stefano-frixione.jpg"
 
   - name: "Theo Heimel"
     role: "MadNIS & MadSpace"
