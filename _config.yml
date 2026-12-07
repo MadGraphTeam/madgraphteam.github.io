@@ -27,6 +27,7 @@ github_url:       "https://github.com/mg5amcnlo/mg5amcnlo"        # MadGraph5_aM
 download_url:     "https://launchpad.net/mg5amcnlo"               # legacy release downloads
 docs_url:         "https://docs.madgraph.org/stable/"             # MadGraph7 documentation
 docs_install_url: "https://docs.madgraph.org/stable/installation.html" # Install instructions
+docs_firststeps_url: "https://docs.madgraph.org/stable/first_steps.html" # First steps guide
 madnis_url:       "https://madnis.madgraph.org/stable/"           # MadNIS documentation
 
 # Resource / mirror links (used on the home page)

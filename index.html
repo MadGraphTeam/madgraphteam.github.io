@@ -15,7 +15,7 @@ title: MadGraph Collaboration
       </div>
 
       <p class="hero-subtitle">
-        The successor to MadGraph5_aMC@NLO.
+        Home of MadGraph7, the successor to MadGraph5_aMC@NLO.
       </p>
 
       <div class="hero-actions">
@@ -27,27 +27,12 @@ title: MadGraph Collaboration
           </svg>
           Download MadGraph7
         </a>
+        <a href="{{ site.docs_firststeps_url }}" class="btn btn-outline" target="_blank" rel="noopener noreferrer">
+          First steps
+        </a>
         <a href="{{ site.docs_url }}" class="btn btn-outline" target="_blank" rel="noopener noreferrer">
           Documentation
         </a>
-      </div>
-
-      <div class="hero-install">
-        <span class="hero-install-label">unpack the release and start the interface</span>
-        <div class="hero-install-box">
-          <span class="hero-install-prompt" aria-hidden="true">$</span>
-          <code class="hero-install-code" id="cmd-text">./bin/madgraph</code>
-          <button class="hero-install-copy" id="cmd-copy" type="button" aria-label="Copy command" title="Copy to clipboard">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
-              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
-            </svg>
-          </button>
-        </div>
-        <span class="hero-install-label">
-          Python&nbsp;3.12+ and a C++ compiler ·
-          <a href="{{ site.docs_install_url }}" target="_blank" rel="noopener noreferrer">installation guide</a>
-        </span>
       </div>
 
     </div>
@@ -146,7 +131,7 @@ title: MadGraph Collaboration
         <p class="nf-desc">Improved amplitude and colour handling for processes with many final-state particles.</p>
       </a>
 
-      <div class="nf-card">
+      <a class="nf-card" href="{{ '/publications/' | relative_url }}#pub-2609.02794">
         <div class="nf-top">
           <div class="nf-icon">
             <!-- spin / rotation -->
@@ -163,9 +148,9 @@ title: MadGraph Collaboration
         <div class="nf-name">Improved spin correlations</div>
         <div class="nf-tool">MadSpin</div>
         <p class="nf-desc">More accurate spin-correlated decays of intermediate resonances in MadSpin.</p>
-      </div>
+      </a>
 
-      <div class="nf-card">
+      <a class="nf-card" href="{{ site.madboard_url }}" target="_blank" rel="noopener noreferrer">
         <div class="nf-top">
           <div class="nf-icon">
             <!-- web interface: dashboard / panels -->
@@ -180,25 +165,9 @@ title: MadGraph Collaboration
         <div class="nf-name">Interactive web interface</div>
         <div class="nf-tool">MadBoard</div>
         <p class="nf-desc">A new browser interface that replaces the old static HTML run information with an interactive dashboard.</p>
-      </div>
-
-      <a class="nf-card" href="{{ site.madagents_url }}" target="_blank" rel="noopener noreferrer">
-        <div class="nf-top">
-          <div class="nf-icon">
-            <!-- AI / agents: sparkles -->
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M12 3l1.8 4.9 4.9 1.8-4.9 1.8L12 16.4l-1.8-4.9L5.3 9.7l4.9-1.8z"/>
-              <path d="M18.5 14.5l.7 1.9 1.9.7-1.9.7-.7 1.9-.7-1.9-1.9-.7 1.9-.7z"/>
-            </svg>
-          </div>
-          <span class="nf-badge">AI</span>
-        </div>
-        <div class="nf-name">AI-assisted workflows</div>
-        <div class="nf-tool">MadAgents</div>
-        <p class="nf-desc">Agent-based interfaces that chain prediction and validation steps, now supporting MadGraph7.</p>
       </a>
 
-      <div class="nf-card">
+      <a class="nf-card" href="{{ '/publications/' | relative_url }}#pub-2108.10261">
         <div class="nf-top">
           <div class="nf-icon">
             <!-- lepton colliders: converging beams -->
@@ -213,9 +182,9 @@ title: MadGraph Collaboration
         <div class="nf-name">Lepton colliders</div>
         <div class="nf-tool">Beamstrahlung &amp; EVA</div>
         <p class="nf-desc">Automated predictions for lepton collisions, with beamstrahlung, electron structure functions, and weak bosons as partons.</p>
-      </div>
+      </a>
 
-      <div class="nf-card">
+      <a class="nf-card" href="{{ '/publications/' | relative_url }}#pub-2207.03012">
         <div class="nf-top">
           <div class="nf-icon">
             <!-- ultra-peripheral: two ions exchanging a photon -->
@@ -229,111 +198,13 @@ title: MadGraph Collaboration
         <div class="nf-name">Ultra-peripheral collisions</div>
         <div class="nf-tool">gamma-UPC</div>
         <p class="nf-desc">Two-photon processes in ultra-peripheral proton and ion collisions, with NLO QCD and electroweak corrections.</p>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- Core capabilities -->
-<section class="about">
-  <div class="container">
-    <div class="about-head">
-      <div class="section-label">Core capabilities</div>
-      <h2 class="section-title">A complete framework for collider phenomenology</h2>
-      <p class="section-lead">
-        MadGraph7 carries forward the full physics of the MadGraph5_aMC@NLO line —
-        automated matrix elements and Monte&nbsp;Carlo simulation, from leading order for any
-        user-defined Lagrangian to next-to-leading order for models that support it.
-      </p>
-    </div>
-
-    <ul class="feature-grid">
-      <li class="feature-item">
-        <div class="feature-icon">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M4 4 20 20M20 4 4 20"/><circle cx="12" cy="12" r="2.3" fill="currentColor" stroke="none"/>
-          </svg>
-        </div>
-        <div>
-          <div class="feature-title">Automated matrix elements</div>
-          <p class="feature-desc">Tree-level and one-loop amplitudes for arbitrary processes, including loop-induced ones through MadLoop.</p>
-        </div>
-      </li>
-
-      <li class="feature-item">
-        <div class="feature-icon">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="12" cy="12" r="3.5"/><path d="M3 6 9.1 10.1M3 18 9.1 13.9M21 6 14.9 10.1M21 18 14.9 13.9"/>
-          </svg>
-        </div>
-        <div>
-          <div class="feature-title">NLO QCD &amp; electroweak</div>
-          <p class="feature-desc">Next-to-leading-order corrections in QCD and the electroweak sector for Standard Model processes.</p>
-        </div>
-      </li>
-
-      <li class="feature-item">
-        <div class="feature-icon">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="12" cy="4" r="1.6"/><circle cx="6.5" cy="13" r="1.6"/><circle cx="17.5" cy="13" r="1.6"/>
-            <circle cx="3.5" cy="20" r="1.3"/><circle cx="9.5" cy="20" r="1.3"/><circle cx="14.5" cy="20" r="1.3"/><circle cx="20.5" cy="20" r="1.3"/>
-            <path d="M11 5.3 7.5 11.6M13 5.3 16.5 11.6M5.8 14.5 4.2 18.6M7.2 14.5 8.8 18.6M16.8 14.5 15.2 18.6M18.2 14.5 19.8 18.6"/>
-          </svg>
-        </div>
-        <div>
-          <div class="feature-title">Parton-shower matching</div>
-          <p class="feature-desc">MC@NLO matching to Pythia8 and Herwig with FxFx and MLM multi-jet merging, via standard Les Houches output.</p>
-        </div>
-      </li>
-
-      <li class="feature-item">
-        <div class="feature-icon">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M12 2.5 2.5 7 12 11.5 21.5 7 12 2.5z"/><path d="M2.5 12 12 16.5 21.5 12"/><path d="M2.5 17 12 21.5 21.5 17"/>
-          </svg>
-        </div>
-        <div>
-          <div class="feature-title">Any model, including BSM</div>
-          <p class="feature-desc">Simulate any user-defined Lagrangian through the UFO model format, with models from FeynRules.</p>
-        </div>
-      </li>
-
-      <li class="feature-item">
-        <div class="feature-icon">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="12" cy="12" r="1.7" fill="currentColor" stroke="none"/>
-            <path d="M12 4.2a7.8 7.8 0 0 1 6.8 4"/><path d="M12 19.8a7.8 7.8 0 0 1-6.8-4"/>
-            <polyline points="18.8 4 19.1 8.2 15 8"/><polyline points="5.2 20 4.9 15.8 9 16"/>
-          </svg>
-        </div>
-        <div>
-          <div class="feature-title">Spin-correlated decays</div>
-          <p class="feature-desc">Decays of intermediate resonances with full spin correlations using MadSpin.</p>
-        </div>
-      </li>
-
-      <li class="feature-item">
-        <div class="feature-icon">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3"/><line x1="13" y1="15" x2="17" y2="15"/>
-          </svg>
-        </div>
-        <div>
-          <div class="feature-title">Python&nbsp;3 interface</div>
-          <p class="feature-desc">A scriptable Python&nbsp;3 command interface for automated, reproducible runs.</p>
-        </div>
-      </li>
-    </ul>
-
-    <!-- <div class="about-cta">
-      <a href="{{ site.docs_url }}" class="btn btn-outline" target="_blank" rel="noopener noreferrer">
-        Read the documentation
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
-        </svg>
       </a>
-    </div> -->
+
+    </div>
+
+    <p class="section-lead" style="text-align: center; margin: 2.25rem auto 0;">
+      Everything from MadGraph5_aMC@NLO is still included.
+    </p>
   </div>
 </section>
 
