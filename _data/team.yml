@@ -28,14 +28,14 @@ people:
     url: "https://www.particle-nuclear.lu.se/rikkert-frederix"
     inspire: "https://inspirehep.net/authors/1040388"
     photo: "/assets/images/team/rikkert-frederix.webp"
-    tools: ["madgraph", "amplicol", "madfks", "mcatnlo", "fxfx", "nlo-hardware", "mlm", "nlo-ew", "ew-sudakov", "amcfast"]
+    tools: ["madgraph", "amplicol", "madevent", "madloop", "madfks", "mcatnlo", "fxfx", "madspin", "nlo-hardware", "mlm", "resummation", "nlo-ew", "ew-sudakov", "amcfast"]
 
   - name: "Stefano Frixione"
     role: "NLO, MC@NLO, e+e- colliders"
     affiliations: ["INFN Genova"]
     url: "https://th-dep.web.cern.ch/roster/frixione-stefano"
     inspire: "https://inspirehep.net/authors/1009385"
-    tools: ["madgraph", "mcatnlo", "fxfx", "nlo-ew", "lepton", "amcfast"]
+    tools: ["madgraph", "madloop", "madfks", "mcatnlo", "fxfx", "madstr", "resummation", "nlo-ew", "lepton", "amcfast"]
 
   - name: "Theo Heimel"
     role: "Phase-space integration and ML for event generation"
@@ -43,7 +43,7 @@ people:
     url: "https://theoheimel.com/"
     inspire: "https://inspirehep.net/authors/2838330"
     photo: "/assets/images/team/theo-heimel.png"
-    tools: ["amplicol", "madspace", "madnis", "madboard", "mlm"]
+    tools: ["madmatrix", "amplicol", "madspace", "madnis", "madboard", "mlm"]
 
   - name: "Valentin Hirschi"
     role: "(Multi-)loop computations, NNLO and multi-particle amplitudes"
@@ -51,7 +51,7 @@ people:
     url: "https://www.itp.unibe.ch/about_us/people/people/index_eng.html?id=248"
     inspire: "https://inspirehep.net/authors/1074931"
     photo: "/assets/images/team/valentin-hirschi.jpg"
-    tools: ["madgraph", "amplicol", "madloop", "loop-induced", "nlo-ew", "ufo"]
+    tools: ["madgraph", "amplicol", "madloop", "madstr", "bsm", "loop-induced", "nlo-ew", "ufo"]
 
   - name: "Lenart Jerala"
     role: "Electroweak Sudakov logarithms"
@@ -65,14 +65,14 @@ people:
     url: "https://cp3.irmp.ucl.ac.be/public/member/41"
     inspire: "https://inspirehep.net/authors/999053"
     photo: "/assets/images/team/fabio-maltoni.jpg"
-    tools: ["madgraph", "eva", "quantum", "maddm", "maddump", "madweight", "smeft-nlo"]
+    tools: ["madgraph", "aloha", "madnis", "madevent", "madloop", "madfks", "bsm", "onia", "mlm", "nlo-ew", "eva", "quantum", "maddm", "maddump", "madweight", "smeft-nlo"]
 
   - name: "Daniele Massaro"
     role: "Hardware acceleration"
     affiliations: ["CERN"]
     inspire: "https://inspirehep.net/authors/2029009"
     photo: "/assets/images/team/daniele-massaro.png"
-    tools: ["madmatrix", "nlo-hardware", "maddm"]
+    tools: ["madmatrix", "madspace", "madnis", "nlo-hardware", "maddm"]
 
   - name: "Olivier Mattelaer"
     role: "Code development and management coordinator"
@@ -80,14 +80,14 @@ people:
     url: "https://cp3.irmp.ucl.ac.be/public/member/38"
     inspire: "https://inspirehep.net/authors/1065036"
     photo: "/assets/images/team/olivier-mattelaer.jpg"
-    tools: ["madgraph", "madmatrix", "aloha", "madspace", "madnis", "madevent", "madloop", "madfks", "mcatnlo", "madspin", "madtrex", "nlo-hardware", "polarised", "bsm", "mlm", "ew-sudakov", "lepton", "eva", "maddm", "maddump", "madweight", "ufo"]
+    tools: ["madgraph", "madmatrix", "aloha", "madspace", "madnis", "madevent", "madloop", "madfks", "mcatnlo", "madspin", "madtrex", "nlo-hardware", "gauge", "polarised", "bsm", "onia", "loop-induced", "mlm", "ew-sudakov", "lepton", "eva", "asymmetric", "quantum", "maddm", "maddump", "madweight", "ufo"]
 
   - name: "Kentarou Mawatari"
     role: "New physics and efficient amplitude simulations"
     affiliations: ["Iwate University"]
     url: "https://www.se.iwate-u.ac.jp/en/teacher/mawatari-kentarou/"
     inspire: "https://inspirehep.net/authors/998210"
-    tools: ["gauge"]
+    tools: ["madstr", "gauge", "bsm"]
 
   - name: "Luca Maxia"
     role: "Quarkonia, leptonia and photon-induced processes"
@@ -117,7 +117,7 @@ people:
     url: "https://hepsoftwarefoundation.org/profiles/stefan_roiser.html"
     inspire: "https://inspirehep.net/authors/1020499"
     photo: "/assets/images/team/stefan-roiser.jpg"
-    tools: ["madmatrix"]
+    tools: ["madmatrix", "madtrex", "nlo-hardware"]
 
   - name: "Richard Ruiz"
     role: "Polarised predictions and the effective vector-boson approximation"
@@ -133,7 +133,7 @@ people:
     url: "http://www.lpthe.jussieu.fr/~hshao/"
     inspire: "https://inspirehep.net/authors/1077844"
     photo: "/assets/images/team/hua-sheng-shao.jpg"
-    tools: ["madgraph", "madloop", "gamma-upc", "onia", "nlo-ew"]
+    tools: ["madgraph", "madloop", "madstr", "gamma-upc", "bsm", "onia", "nlo-ew", "asymmetric"]
 
   - name: "Lukas Simon"
     role: "Quarkonia, leptonia and ultra-peripheral collisions"
@@ -146,7 +146,7 @@ people:
     affiliations: ["University of Illinois"]
     url: "https://physics.illinois.edu/people/directory/profile/tstelzer"
     inspire: "https://inspirehep.net/authors/987584"
-    tools: ["madgraph"]
+    tools: ["madgraph", "aloha", "madevent", "madfks", "onia"]
 
   - name: "František Stloukal"
     role: "Mixed precision and performance"
@@ -157,7 +157,7 @@ people:
     role: "NLO matching to parton showers"
     affiliations: ["University of Turin"]
     inspire: "https://inspirehep.net/authors/1069198"
-    tools: ["madgraph", "mcatnlo"]
+    tools: ["madgraph", "mcatnlo", "fxfx"]
 
   - name: "Andrea Valassi"
     role: "Data-parallel computing for event generation"
@@ -193,4 +193,4 @@ people:
     url: "https://pcteserver.mi.infn.it/~mzaro/index.html"
     inspire: "https://inspirehep.net/authors/1065776"
     photo: "/assets/images/team/marco-zaro.png"
-    tools: ["madgraph", "mcatnlo", "madstr", "nlo-hardware", "nlo-ew", "ew-sudakov", "lepton", "pineappl"]
+    tools: ["madgraph", "madnis", "mcatnlo", "madstr", "nlo-hardware", "nlo-ew", "ew-sudakov", "lepton", "pineappl"]

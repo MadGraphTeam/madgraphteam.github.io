@@ -1010,7 +1010,7 @@ a.nf-card {
   .pub-tabs[hidden], .publication-item[hidden], .person-card[hidden] { display: none; }
 }
 
-// Team card: "works on" popover
+// Team card: "contributed to" popover
 .person-card { position: relative; }
 .person-card.has-tools { cursor: pointer; }
 button.person-link { background: none; cursor: pointer; font: inherit; padding: 0; }
