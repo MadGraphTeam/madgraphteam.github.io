@@ -1,0 +1,195 @@
+# Codes, physics features, plugins and associated tools, rendered on /ecosystem/
+# (by component and by person). Nothing here ranks people. Names come from records:
+#
+# refs: arXiv numbers, oldest first (the original paper, then later ones).
+#   The authors are taken from _data/publications.yml, so a paper must be on the
+#   Publications page to show its authors. Otherwise only the arXiv link is shown.
+# mg7: contributors named in the section footnote of the MadGraph7 paper, written
+#   exactly as in _data/team.yml.
+# contact (optional, opt-in only): set it only when the person has agreed.
+# url (optional): code or documentation.
+groups:
+  - group: "Codes"
+    id: "codes"
+    items:
+      - name: "MadMatrix"
+        what: "Matrix elements on vector CPUs and GPUs"
+        refs: ["2106.12631", "2507.21039"]
+        mg7: ["Daniele Massaro", "Olivier Mattelaer", "Stefan Roiser", "František Stloukal", "Andrea Valassi", "Zenny Wettersten"]
+
+      - name: "AmpliCol"
+        what: "Recursive amplitudes and colour sampling for high multiplicities"
+        refs: ["2601.19483", "2610.10729"]
+        mg7: ["Rikkert Frederix", "Theo Heimel", "Valentin Hirschi", "Timea Vitos"]
+
+      - name: "MadSpace"
+        what: "Phase-space integration and event generation"
+        refs: ["2602.06895"]
+        mg7: ["Theo Heimel", "Olivier Mattelaer", "Ramon Winterhalder"]
+
+      - name: "MadNIS"
+        what: "Neural importance sampling"
+        refs: ["2212.06172", "2610.17177"]
+        mg7: ["Theo Heimel", "Olivier Mattelaer", "Tilman Plehn", "Ramon Winterhalder"]
+        url: "https://madnis.madgraph.org/stable/"
+
+      - name: "MadEvent"
+        what: "Event generation and unweighting"
+        refs: ["hep-ph/0208156"]
+        mg7: ["Olivier Mattelaer"]
+
+      - name: "MadLoop"
+        what: "One-loop amplitudes"
+        refs: ["1103.0621"]
+        mg7: ["Valentin Hirschi", "Hua-Sheng Shao"]
+
+      - name: "MadFKS"
+        what: "FKS subtraction at NLO"
+        refs: ["hep-ph/9512328", "hep-ph/9706545", "0908.4272"]
+        mg7: ["Rikkert Frederix", "Olivier Mattelaer", "Andrea Valassi"]
+
+      - name: "MC@NLO"
+        what: "Matching NLO computations to parton showers"
+        refs: ["hep-ph/0204244", "2002.12716", "2310.04160"]
+        mg7: ["Rikkert Frederix", "Stefano Frixione", "Paolo Torrielli", "Andrea Valassi", "Marco Zaro"]
+
+      - name: "FxFx"
+        what: "Multi-jet merging at NLO"
+        refs: ["1209.6215"]
+        mg7: ["Rikkert Frederix", "Stefano Frixione"]
+
+      - name: "MadSpin"
+        what: "Spin-correlated decays of heavy resonances"
+        refs: ["1212.3460", "2609.02794"]
+        mg7: ["Spyros Argyropoulos", "Valentin Durupt", "Olivier Mattelaer"]
+
+      - name: "MadSTR"
+        what: "Overlapping resonances beyond LO"
+        refs: ["1907.04898"]
+        mg7: ["Marco Zaro"]
+
+      - name: "MadtRex"
+        what: "Event reweighting"
+        refs: ["2510.05100"]
+        mg7: ["Olivier Mattelaer", "Zenny Wettersten"]
+
+      - name: "gamma-UPC"
+        what: "Photon-photon processes in ultra-peripheral collisions"
+        refs: ["2207.03012", "2504.10104"]
+        mg7: ["Luca Maxia", "Hua-Sheng Shao", "Lukas Simon"]
+
+      - name: "MadBoard"
+        what: "Interactive web interface"
+        mg7: ["Theo Heimel", "Olivier Mattelaer", "Tilman Plehn"]
+        url: "https://github.com/MadGraphTeam/MadBoard"
+
+      - name: "MadAgents"
+        what: "Agentic support for MadGraph users"
+        refs: ["2601.21015"]
+        mg7: ["Theo Heimel", "Olivier Mattelaer", "Tilman Plehn"]
+        url: "https://github.com/MadGraphTeam/MadAgents"
+
+  - group: "Physics features"
+    id: "physics"
+    items:
+      - name: "Gauge choices"
+        what: "Helicity amplitudes in the Feynman-diagram gauge"
+        refs: ["2405.01256"]
+        mg7: ["Kentarou Mawatari"]
+
+      - name: "Polarised predictions"
+        what: "Polarised matrix elements at LO and NLO QCD"
+        refs: ["1912.01725"]
+        mg7: ["Olivier Mattelaer", "Richard Ruiz"]
+
+      - name: "BSM support"
+        what: "Coupling orders, EFT expansions, decay widths and running parameters"
+        refs: ["1402.1178"]
+        mg7: ["Olivier Mattelaer"]
+
+      - name: "Quarkonia and leptonia"
+        what: "Bound-state production in NRQCD and NRQED"
+        refs: ["0712.2770", "2510.26773", "2607.26739"]
+        mg7: ["Luca Maxia", "Hua-Sheng Shao", "Lukas Simon"]
+
+      - name: "Loop-induced processes"
+        what: "Processes without a tree-level contribution, at LO and NLO"
+        refs: ["1507.00020"]
+        mg7: ["Valentin Hirschi"]
+
+      - name: "MLM merging"
+        what: "Multi-jet merging at LO"
+        refs: ["0706.2569"]
+        mg7: ["Rikkert Frederix", "Theo Heimel", "Olivier Mattelaer"]
+
+      - name: "NLO EW corrections"
+        what: "Complete-NLO predictions and EW renormalisation schemes"
+        refs: ["1804.10017"]
+        mg7: ["Rikkert Frederix", "Stefano Frixione", "Valentin Hirschi", "Davide Pagani", "Hua-Sheng Shao", "Marco Zaro"]
+
+      - name: "EW Sudakov logarithms"
+        what: "High-energy EW corrections, also in merged predictions"
+        refs: ["2110.03714", "2610.08950"]
+        mg7: ["Rikkert Frederix", "Lenart Jerala", "Davide Pagani", "Timea Vitos", "Marco Zaro"]
+
+      - name: "Lepton collisions"
+        what: "Beamstrahlung, electron PDFs and NLO corrections"
+        refs: ["2108.10261"]
+        mg7: ["Stefano Frixione", "Olivier Mattelaer", "Marco Zaro"]
+
+      - name: "Effective vector-boson approximation"
+        what: "Weak bosons as partons"
+        refs: ["2111.02442"]
+        mg7: ["Fabio Maltoni", "Olivier Mattelaer", "Richard Ruiz"]
+
+      - name: "Quantum information"
+        what: "Spin-density matrices and quantum observables"
+        refs: ["2510.17730"]
+        mg7: ["Valentin Durupt", "Fabio Maltoni"]
+
+  - group: "Plugins and associated tools"
+    id: "tools"
+    items:
+      - name: "MadDM"
+        what: "Dark-matter relic density, direct and indirect detection"
+        refs: ["1308.4955", "2107.04598"]
+
+      - name: "MadDump"
+        what: "Beam-dump experiments"
+        refs: ["1812.06771"]
+
+      - name: "MadWeight"
+        what: "Matrix-element method"
+        refs: ["1007.3300"]
+
+      - name: "FeynRules"
+        what: "Feynman rules and UFO models from a Lagrangian"
+        refs: ["1310.1921"]
+
+      - name: "UFO"
+        what: "Universal FeynRules Output model format"
+        refs: ["1108.2040", "2304.09883"]
+
+      - name: "NLOCT"
+        what: "UV and R2 counterterms for NLO models"
+        refs: ["1406.3030"]
+
+      - name: "SMEFT@NLO"
+        what: "SMEFT model at NLO in QCD"
+        refs: ["2008.11743"]
+
+      - name: "MadAnalysis 5"
+        what: "Analysis and recasting of simulated events"
+        refs: ["1206.1599"]
+
+      - name: "aMCfast"
+        what: "Fast NLO interpolation grids for PDF fits"
+        refs: ["1406.7693"]
+
+      - name: "PineAPPL"
+        what: "Interpolation grids with QCD and EW corrections"
+        refs: ["2008.12789"]
+
+      - name: "MadFlow"
+        what: "Event generation on GPUs with machine-learning frameworks"
+        refs: ["2106.10279"]

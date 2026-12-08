@@ -1,0 +1,10 @@
+{%- comment -%} One author name; linked to the Team card if it matches a member (surname and first initial). Usage: {% include eco-author.html a=name %} {%- endcomment -%}
+{%- assign a_parts = include.a | split: " " -%}
+{%- assign a_first = include.a | slice: 0 -%}
+{%- assign eco_match = "" -%}
+{%- for t in site.data.team.people -%}
+{%- assign t_parts = t.name | split: " " -%}
+{%- assign t_first = t.name | slice: 0 -%}
+{%- if t_parts.last == a_parts.last and t_first == a_first -%}{%- assign eco_match = t.name -%}{%- endif -%}
+{%- endfor -%}
+{%- if eco_match != "" -%}<a class="eco-author is-member" href="{{ '/team/' | relative_url }}#{{ eco_match | slugify: 'latin' }}">{{ include.a }}</a>{%- else -%}<span class="eco-author">{{ include.a }}</span>{%- endif -%}

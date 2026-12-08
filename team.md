@@ -7,7 +7,7 @@ subtitle: An international collaboration of particle physicists advancing Monte 
 {% assign people = site.data.team.people %}
 <div class="people-grid">
   {% for person in people %}
-  <div class="person-card">
+  <div class="person-card" id="{{ person.name | slugify: 'latin' }}">
     {% if person.photo %}
     <img class="person-avatar" src="{{ person.photo | relative_url }}" alt="{{ person.name }}" loading="lazy">
     {% else %}
