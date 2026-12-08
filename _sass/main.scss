@@ -1007,10 +1007,7 @@ a.nf-card {
 }
 
 .is-tool-filtered {
-  .pub-tab-nav, .pub-section-nav { display: none; }
-  .pub-tab-panel { display: none; }
-  .pub-tab-panel.has-match { display: block; margin-bottom: 2rem; }
-  .publication-item[hidden], .pub-section[hidden], .person-card[hidden] { display: none; }
+  .pub-tabs[hidden], .publication-item[hidden], .person-card[hidden] { display: none; }
 }
 
 // Team card: "works on" popover

@@ -114,21 +114,23 @@ subtitle: Papers by and for the MadGraph collaboration.
 <script>
 (function() {
   if (!document.documentElement.classList.contains('is-tool-filtered')) return;
-  // show every tab that has a match, with its tab label as heading, and hide empty sections
-  document.querySelectorAll('.pub-section').forEach(function(sec) {
-    sec.hidden = !sec.querySelector('.publication-item:not([hidden])');
+  // In filter mode, show the matching papers as one list, newest first, without tabs or section headings.
+  var items = Array.prototype.filter.call(document.querySelectorAll('.publication-item'), function(el) { return !el.hidden; });
+  function key(el) {
+    var y = parseInt((el.querySelector('.pub-year') || {}).textContent, 10) || 0;
+    return [y, (el.id || '').replace('pub-', '')];
+  }
+  items.sort(function(a, b) {
+    var ka = key(a), kb = key(b);
+    if (kb[0] !== ka[0]) return kb[0] - ka[0];
+    return kb[1] > ka[1] ? 1 : kb[1] < ka[1] ? -1 : 0;
   });
-  document.querySelectorAll('.pub-tab-panel').forEach(function(panel) {
-    var has = !!panel.querySelector('.publication-item:not([hidden])');
-    panel.classList.toggle('has-match', has);
-    if (has) {
-      var btn = document.querySelector('.pub-tab-btn[data-tab="' + panel.id.replace('tab-', '') + '"]');
-      var h = document.createElement('h2');
-      h.className = 'pub-section-title tool-filter-heading';
-      h.textContent = btn ? btn.textContent : '';
-      panel.insertBefore(h, panel.firstChild);
-    }
-  });
+  var list = document.createElement('div');
+  list.className = 'publications-list';
+  items.forEach(function(el) { list.appendChild(el); });
+  var tabs = document.querySelector('.pub-tabs');
+  tabs.parentNode.insertBefore(list, tabs);
+  tabs.hidden = true;
 })();
 </script>
 
