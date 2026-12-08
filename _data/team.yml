@@ -166,9 +166,8 @@ people:
     tools: ["madmatrix", "madfks", "mcatnlo", "nlo-hardware"]
 
   - name: "Timea Vitos"
-    role: "High-multiplicity event generation and colour"
-    affiliations: ["Lund University"]
-    url: "https://www.lunduniversity.lu.se/lucat/user/e1d79104e305b7208704a70b77dbc483"
+    role: "High-multiplicity QCD event generation and EW Sudakov logarithms"
+    affiliations: ["Uppsala University", "ELTE Budapest"]
     inspire: "https://inspirehep.net/authors/1844540"
     photo: "/assets/images/team/timea-vitos.webp"
     tools: ["amplicol", "ew-sudakov"]
