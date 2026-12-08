@@ -75,7 +75,7 @@ people:
     tools: ["madmatrix", "madspace", "madnis", "nlo-hardware", "maddm"]
 
   - name: "Olivier Mattelaer"
-    role: "Code development and management coordinator"
+    role: "Core development and coordination"
     affiliations: ["CP3, UCLouvain"]
     url: "https://cp3.irmp.ucl.ac.be/public/member/38"
     inspire: "https://inspirehep.net/authors/1065036"
