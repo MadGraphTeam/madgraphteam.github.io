@@ -947,6 +947,35 @@ a.nf-card {
 
 .pub-tab-panel { display: none; &.active { display: block; } }
 
+.pub-section-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--text);
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 100px;
+    padding: 0.3rem 0.8rem;
+    text-decoration: none;
+    transition: border-color 0.15s ease, color 0.15s ease;
+    &:hover { color: var(--accent); border-color: var(--accent-line); text-decoration: none; }
+  }
+}
+
+.pub-section-count { font-size: 0.72rem; font-weight: 700; color: var(--muted); }
+
+.pub-section { margin-bottom: 2.5rem; scroll-margin-top: 5rem; }
+
+.pub-section-title { font-size: 1.1rem; font-weight: 700; color: var(--text); margin-bottom: 0.875rem; }
+
 .publications-list {
   display: flex;
   flex-direction: column;

@@ -56,125 +56,609 @@ main:
     note: ""
 
 contributing:
-  - title: "MadNIS, Ready for Production at LO"
-    authors: "T. Heimel, O. Mattelaer, D. Massaro, R. Winterhalder"
-    journal: ""
-    year: 2026
-    arxiv: "2610.17177"
-    doi: ""
-    note: "Submitted"
 
-  - title: "MadSpin2: automated spin-entangled decays of heavy resonances via the spin-density matrix formalism"
-    authors: "S. Argyropoulos, V. Durupt, O. Mattelaer"
-    journal: ""
-    year: 2026
-    arxiv: "2609.02794"
-    doi: ""
-    note: "Submitted"
+  - section: "Matrix elements and models"
+    id: "pubs-matrix-elements"
+    papers:
+      - title: "Bound-state production in MadGraph5_aMC@NLO"
+        authors: "A. Colpani Serri, C. A. Flett, J.-P. Lansberg, O. Mattelaer, H.-S. Shao, L. Simon"
+        journal: ""
+        year: 2026
+        arxiv: "2609.17337"
+        doi: ""
+        note: ""
 
-  - title: "MadSpace — Event Generation for the Era of GPUs and ML"
-    authors: "T. Heimel, O. Mattelaer, R. Winterhalder"
-    journal: ""
-    year: 2026
-    arxiv: "2602.06895"
-    doi: ""
-    note: "Submitted"
+      - title: "Extensions of MadGraph5_aMC@NLO for bound-state production studies"
+        authors: "A. Colpani Serri, C. A. Flett, J.-P. Lansberg, O. Mattelaer, H.-S. Shao, L. Simon"
+        journal: "PoS EPS-HEP2025 (2026) 244"
+        year: 2026
+        arxiv: ""
+        doi: "10.22323/1.485.0244"
+        note: ""
 
-  - title: "MadAgents"
-    authors: "T. Plehn, D. Schiller, N. Schmal"
-    journal: ""
-    year: 2026
-    arxiv: "2601.21015"
-    doi: ""
-    note: "Submitted"
+      - title: "Automated event generation for S-wave quarkonium and leptonium production in NRQCD and NRQED"
+        authors: "A. Colpani Serri, C. A. Flett, J.-P. Lansberg, O. Mattelaer, H.-S. Shao, L. Simon"
+        journal: "JHEP 02 (2026) 159"
+        year: 2025
+        arxiv: "2510.26773"
+        doi: "10.1007/JHEP02(2026)159"
+        note: ""
 
-  - title: "Event generation with exponential scaling in multiplicity using AmpliCol"
-    authors: "R. Frederix, T. Vitos"
-    journal: ""
-    year: 2026
-    arxiv: "2601.19483"
-    doi: ""
-    note: "Submitted"
+      - title: "Automatic generation of helicity amplitudes in the Feynman-diagram gauge"
+        authors: "K. Hagiwara, J. Kanzaki, O. Mattelaer, K. Mawatari, Y.-J. Zheng"
+        journal: "Phys. Rev. D 110 (2024) 056024"
+        year: 2024
+        arxiv: "2405.01256"
+        doi: "10.1103/PhysRevD.110.056024"
+        note: ""
 
-  - title: "Automated computation of spin-density matrices and quantum observables for collider physics"
-    authors: "V. Durupt, F. Maltoni, O. Mattelaer"
-    journal: ""
-    year: 2025
-    arxiv: "2510.17730"
-    doi: ""
-    note: "Submitted"
+      - title: "UFO 2.0: the ‘Universal Feynman Output’ format"
+        authors: "L. Darmé, C. Degrande, C. Duhr, B. Fuks, M. Goodsell, G. Heinrich, V. Hirschi, S. Höche, M. Höfer, J. Isaacson, O. Mattelaer, T. Ohl, et al."
+        journal: "Eur. Phys. J. C 83 (2023) 631"
+        year: 2023
+        arxiv: "2304.09883"
+        doi: "10.1140/epjc/s10052-023-11780-9"
+        note: ""
 
-  - title: "Data-parallel leading-order event generation in MadGraph5_aMC@NLO"
-    authors: "S. Hageböck, D. Massaro, O. Mattelaer, S. Roiser, A. Valassi, Z. Wettersten"
-    journal: ""
-    year: 2025
-    arxiv: "2507.21039"
-    doi: ""
-    note: "Submitted"
+      - title: "Improving colour computations in MadGraph5_aMC@NLO and exploring a 1/Nc expansion"
+        authors: "A. Lifson, O. Mattelaer"
+        journal: "Eur. Phys. J. C 82 (2022) 1144"
+        year: 2022
+        arxiv: "2210.07267"
+        doi: "10.1140/epjc/s10052-022-11078-2"
+        note: ""
 
-  - title: "Leading-colour-based unweighted event generation for multi-parton tree-level processes"
-    authors: "R. Frederix, T. Vitos"
-    journal: ""
-    year: 2024
-    arxiv: "2409.12128"
-    doi: ""
-    note: "Submitted"
+      - title: "Automated predictions from polarized matrix elements"
+        authors: "D. Buarque Franzosi, O. Mattelaer, R. Ruiz, S. Shil"
+        journal: "JHEP 04 (2020) 082"
+        year: 2019
+        arxiv: "1912.01725"
+        doi: "10.1007/JHEP04(2020)082"
+        note: ""
 
-  - title: "MadNIS Reloaded"
-    authors: "T. Heimel, R. Winterhalder, A. Butter, J. Isaacson, C. Krause, F. Maltoni, O. Mattelaer, T. Plehn"
-    journal: "SciPost Phys. 17 (2024) 023"
-    year: 2024
-    arxiv: "2311.01548"
-    doi: "10.21468/SciPostPhys.17.1.023"
-    note: ""
+      - title: "Automated Computation of One-Loop Amplitudes"
+        authors: "C. Degrande, V. Hirschi, O. Mattelaer"
+        journal: "Ann. Rev. Nucl. Part. Sci. 68 (2018) 291"
+        year: 2018
+        arxiv: ""
+        doi: "10.1146/annurev-nucl-101917-020959"
+        note: ""
 
-  - title: "MadNIS — Neural Multi-Channel Importance Sampling"
-    authors: "T. Heimel, R. Winterhalder, A. Butter, J. Isaacson, C. Krause, F. Maltoni, O. Mattelaer, T. Plehn"
-    journal: "SciPost Phys. 15 (2023) 141"
-    year: 2023
-    arxiv: "2212.06172"
-    doi: "10.21468/SciPostPhys.15.4.141"
-    note: ""
+      - title: "Automated event generation for loop-induced processes"
+        authors: "V. Hirschi, O. Mattelaer"
+        journal: "JHEP 10 (2015) 146"
+        year: 2015
+        arxiv: "1507.00020"
+        doi: "10.1007/JHEP10(2015)146"
+        note: ""
 
-  - title: "gamma-UPC: Automated generation of exclusive photon-photon processes in ultraperipheral proton and nuclear collisions with varying form factors"
-    authors: "H.-S. Shao, D. d'Enterria"
-    journal: "JHEP 09 (2022) 248"
-    year: 2022
-    arxiv: "2207.03012"
-    doi: "10.1007/JHEP09(2022)248"
-    note: ""
+      - title: "Computing decay rates for new physics theories with FeynRules and MadGraph 5_aMC@NLO"
+        authors: "J. Alwall, C. Duhr, B. Fuks, O. Mattelaer, D. G. Öztürk, C.-H. Shen"
+        journal: "Comput. Phys. Commun. 197 (2015) 312"
+        year: 2014
+        arxiv: "1402.1178"
+        doi: "10.1016/j.cpc.2015.08.031"
+        note: ""
 
-  - title: "Lepton collisions in MadGraph5_aMC@NLO"
-    authors: "S. Frixione, O. Mattelaer, M. Zaro, X. Zhao"
-    journal: ""
-    year: 2021
-    arxiv: "2108.10261"
-    doi: ""
-    note: ""
+      - title: "Simulating spin- \\frac32 particles at colliders"
+        authors: "N. D. Christensen, P. de Aquino, N. Deutschmann, C. Duhr, B. Fuks, C. Garcia-Cely, O. Mattelaer, K. Mawatari, B. Oexl, Y. Takaesu"
+        journal: "Eur. Phys. J. C 73 (2013) 2580"
+        year: 2013
+        arxiv: "1308.1668"
+        doi: "10.1140/epjc/s10052-013-2580-x"
+        note: ""
 
-  - title: "Automated event generation for loop-induced processes"
-    authors: "V. Hirschi, O. Mattelaer"
-    journal: "JHEP 10 (2015) 146"
-    year: 2015
-    arxiv: "1507.00020"
-    doi: "10.1007/JHEP10(2015)146"
-    note: ""
+      - title: "ALOHA: Automatic Libraries Of Helicity Amplitudes for Feynman Diagram Computations"
+        authors: "P. de Aquino, W. Link, F. Maltoni, O. Mattelaer, T. Stelzer"
+        journal: "Comput. Phys. Commun. 183 (2012) 2254"
+        year: 2011
+        arxiv: "1108.2041"
+        doi: "10.1016/j.cpc.2012.05.004"
+        note: ""
 
-  - title: "Matching NLO QCD computations and parton shower simulations"
-    authors: "S. Frixione, B. R. Webber"
-    journal: "JHEP 06 (2002) 029"
-    year: 2002
-    arxiv: "hep-ph/0204244"
-    doi: "10.1088/1126-6708/2002/06/029"
-    note: ""
+      - title: "UFO - The Universal FeynRules Output"
+        authors: "C. Degrande, C. Duhr, B. Fuks, D. Grellscheid, O. Mattelaer, T. Reiter"
+        journal: "Comput. Phys. Commun. 183 (2012) 1201"
+        year: 2011
+        arxiv: "1108.2040"
+        doi: "10.1016/j.cpc.2012.01.022"
+        note: ""
 
-  - title: "Three-jet cross sections to next-to-leading order"
-    authors: "S. Frixione, Z. Kunszt, A. Signer"
-    journal: "Nucl. Phys. B 467 (1996) 399"
-    year: 1996
-    arxiv: "hep-ph/9512328"
-    doi: "10.1016/0550-3213(96)00110-1"
-    note: ""
+
+  - section: "Hardware acceleration and performance"
+    id: "pubs-hardware"
+    papers:
+      - title: "Data-parallel leading-order event generation in MadGraph5_aMC@NLO"
+        authors: "S. Hageböck, D. Massaro, O. Mattelaer, S. Roiser, A. Valassi, Z. Wettersten"
+        journal: ""
+        year: 2025
+        arxiv: "2507.21039"
+        doi: ""
+        note: "Submitted"
+
+      - title: "Madgraph on GPUs and vector CPUs: Towards production. The 5-year journey to the first LO release CUDACPP v1.00.00"
+        authors: "A. Valassi, T. Childers, S. Hageböck, D. Massaro, O. Mattelaer, N. Nichols, F. Optolowicz, S. Roiser, J. Teig, Z. Wettersten"
+        journal: "EPJ Web Conf. 337 (2025) 01021"
+        year: 2025
+        arxiv: "2503.21935"
+        doi: "10.1051/epjconf/202533701021"
+        note: ""
+
+      - title: "Hardware acceleration for next-to-leading order event generation within MadGraph5_aMC@NLO"
+        authors: "Z. Wettersten, O. Mattelaer, S. Roiser, A. Valassi, M. Zaro"
+        journal: "EPJ Web Conf. 337 (2025) 01230"
+        year: 2025
+        arxiv: "2503.07439"
+        doi: "10.1051/epjconf/202533701230"
+        note: ""
+
+      - title: "Acceleration beyond lowest order event generation. An outlook on further parallelism within MadGraph5_aMC@NLO"
+        authors: "Z. Wettersten, O. Mattelaer, S. Roiser, R. Schöfbeck, A. Valassi"
+        journal: "EPJ Web Conf. 295 (2024) 10001"
+        year: 2023
+        arxiv: "2312.07440"
+        doi: "10.1051/epjconf/202429510001"
+        note: ""
+
+      - title: "Madgraph5_aMC@NLO on GPUs and vector CPUs Experience with the first alpha release"
+        authors: "S. Hageboeck, T. Childers, W. Hopkins, O. Mattelaer, N. Nichols, S. Roiser, J. Teig, A. Valassi, C. Vuosalo, Z. Wettersten"
+        journal: "EPJ Web Conf. 295 (2024) 11013"
+        year: 2023
+        arxiv: "2312.02898"
+        doi: "10.1051/epjconf/202429511013"
+        note: ""
+
+      - title: "Speeding up Madgraph5_aMC@NLO through CPU vectorization and GPU offloading: towards a first alpha release"
+        authors: "A. Valassi, T. Childers, L. Field, S. Hageböck, W. Hopkins, O. Mattelaer, N. Nichols, S. Roiser, D. Smith, J. Teig, C. Vuosalo, Z. Wettersten"
+        journal: "J. Phys. Conf. Ser. 3206 (2026) 012130"
+        year: 2023
+        arxiv: "2303.18244"
+        doi: "10.1088/1742-6596/3206/1/012130"
+        note: ""
+
+      - title: "Developments in Performance and Portability for MadGraph5_aMC@NLO"
+        authors: "A. Valassi, T. Childers, L. Field, S. Hageboeck, W. Hopkins, O. Mattelaer, N. Nichols, S. Roiser, D. Smith"
+        journal: "PoS ICHEP2022 (2022) 212"
+        year: 2022
+        arxiv: "2210.11122"
+        doi: "10.22323/1.414.0212"
+        note: ""
+
+      - title: "Design and engineering of a simplified workflow execution for the MG5aMC event generator on GPUs and vector CPUs"
+        authors: "A. Valassi, S. Roiser, O. Mattelaer, S. Hageboeck"
+        journal: "EPJ Web Conf. 251 (2021) 03045"
+        year: 2021
+        arxiv: "2106.12631"
+        doi: "10.1051/epjconf/202125103045"
+        note: ""
+
+      - title: "Speeding up MadGraph5_aMC@NLO"
+        authors: "O. Mattelaer, K. Ostrolenk"
+        journal: "Eur. Phys. J. C 81 (2021) 435"
+        year: 2021
+        arxiv: "2102.00773"
+        doi: "10.1140/epjc/s10052-021-09204-7"
+        note: ""
+
+
+  - section: "LO event generation"
+    id: "pubs-lo"
+    papers:
+      - title: "MadNIS, Ready for Production at LO"
+        authors: "T. Heimel, O. Mattelaer, D. Massaro, R. Winterhalder"
+        journal: ""
+        year: 2026
+        arxiv: "2610.17177"
+        doi: ""
+        note: "Submitted"
+
+      - title: "MadSpace -- Event Generation for the Era of GPUs and ML"
+        authors: "T. Heimel, O. Mattelaer, R. Winterhalder"
+        journal: ""
+        year: 2026
+        arxiv: "2602.06895"
+        doi: ""
+        note: "Submitted"
+
+      - title: "Event generation with exponential scaling in multiplicity using AmpliCol"
+        authors: "R. Frederix, T. Vitos"
+        journal: "JHEP 04 (2026) 192"
+        year: 2026
+        arxiv: "2601.19483"
+        doi: "10.1007/JHEP04(2026)192"
+        note: ""
+
+      - title: "Leading-colour-based unweighted event generation for multi-parton tree-level processes"
+        authors: "R. Frederix, T. Vitos"
+        journal: "JHEP 12 (2024) 201"
+        year: 2024
+        arxiv: "2409.12128"
+        doi: "10.1007/JHEP12(2024)201"
+        note: ""
+
+      - title: "Differentiable MadNIS-Lite"
+        authors: "T. Heimel, O. Mattelaer, T. Plehn, R. Winterhalder"
+        journal: "SciPost Phys. 18 (2025) 017"
+        year: 2024
+        arxiv: "2408.01486"
+        doi: "10.21468/SciPostPhys.18.1.017"
+        note: ""
+
+      - title: "The MadNIS reloaded"
+        authors: "T. Heimel, N. Huetsch, F. Maltoni, O. Mattelaer, T. Plehn, R. Winterhalder"
+        journal: "SciPost Phys. 17 (2024) 023"
+        year: 2023
+        arxiv: "2311.01548"
+        doi: "10.21468/SciPostPhys.17.1.023"
+        note: ""
+
+      - title: "MadNIS - Neural multi-channel importance sampling"
+        authors: "T. Heimel, R. Winterhalder, A. Butter, J. Isaacson, C. Krause, F. Maltoni, O. Mattelaer, T. Plehn"
+        journal: "SciPost Phys. 15 (2023) 141"
+        year: 2022
+        arxiv: "2212.06172"
+        doi: "10.21468/SciPostPhys.15.4.141"
+        note: ""
+
+      - title: "New Developments in MadGraph/MadEvent"
+        authors: "J. Alwall, P. Artoisenet, S. de Visscher, C. Duhr, R. Frederix, M. Herquet, O. Mattelaer"
+        journal: "AIP Conf. Proc. 1078 (2009) 84"
+        year: 2008
+        arxiv: "0809.2410"
+        doi: "10.1063/1.3052056"
+        note: ""
+
+
+  - section: "NLO computations, matching and merging"
+    id: "pubs-nlo"
+    papers:
+      - title: "Merging meets matching in MC@NLO"
+        authors: "R. Frederix, S. Frixione"
+        journal: "JHEP 12 (2012) 061"
+        year: 2012
+        arxiv: "1209.6215"
+        doi: "10.1007/JHEP12(2012)061"
+        note: ""
+
+      - title: "Automation of one-loop QCD corrections"
+        authors: "V. Hirschi, R. Frederix, S. Frixione, M. V. Garzelli, F. Maltoni, R. Pittau"
+        journal: "JHEP 05 (2011) 044"
+        year: 2011
+        arxiv: "1103.0621"
+        doi: "10.1007/JHEP05(2011)044"
+        note: ""
+
+      - title: "Automation of next-to-leading order computations in QCD: The FKS subtraction"
+        authors: "R. Frederix, S. Frixione, F. Maltoni, T. Stelzer"
+        journal: "JHEP 10 (2009) 003"
+        year: 2009
+        arxiv: "0908.4272"
+        doi: "10.1088/1126-6708/2009/10/003"
+        note: ""
+
+      - title: "Matching NLO QCD computations and parton shower simulations"
+        authors: "S. Frixione, B. R. Webber"
+        journal: "JHEP 06 (2002) 029"
+        year: 2002
+        arxiv: "hep-ph/0204244"
+        doi: "10.1088/1126-6708/2002/06/029"
+        note: ""
+
+      - title: "Three jet cross-sections to next-to-leading order"
+        authors: "S. Frixione, Z. Kunszt, A. Signer"
+        journal: "Nucl. Phys. B 467 (1996) 399"
+        year: 1995
+        arxiv: "hep-ph/9512328"
+        doi: "10.1016/0550-3213(96)00110-1"
+        note: ""
+
+
+  - section: "Lepton, photon and asymmetric collisions"
+    id: "pubs-collisions"
+    papers:
+      - title: "Automated NLO calculations for asymmetric hadron-hadron collisions in MadGraph5_aMC@NLO"
+        authors: "C. Flore, D. Kikoła, A. Kusina, J.-P. Lansberg, O. Mattelaer, A. Safronov"
+        journal: "Eur. Phys. J. A 61 (2025) 239"
+        year: 2025
+        arxiv: "2501.14487"
+        doi: "10.1140/epja/s10050-025-01707-1"
+        note: ""
+
+      - title: "Resolved photoproduction in MadGraph5_aMC@NLO"
+        authors: "L. Manna, A. Safronov, C. Flore, D. Kikola, J.-P. Lansberg, O. Mattelaer"
+        journal: "PoS DIS2024 (2025) 185"
+        year: 2024
+        arxiv: "2410.17061"
+        doi: "10.22323/1.469.0185"
+        note: ""
+
+      - title: "Asymmetric collisions in MadGraph5_aMC@NLO"
+        authors: "L. Manna, A. Safronov, C. Flore, D. Kikola, J.-P. Lansberg, O. Mattelaer"
+        journal: "PoS EPS-HEP2023 (2024) 274"
+        year: 2024
+        arxiv: "2401.14741"
+        doi: "10.22323/1.449.0274"
+        note: ""
+
+      - title: "gamma-UPC: automated generation of exclusive photon-photon processes in ultraperipheral proton and nuclear collisions with varying form factors"
+        authors: "H.-S. Shao, D. d'Enterria"
+        journal: "JHEP 09 (2022) 248"
+        year: 2022
+        arxiv: "2207.03012"
+        doi: "10.1007/JHEP09(2022)248"
+        note: ""
+
+      - title: "A tool for automated perturbative cross section computations of asymmetric hadronic collisions at next-to-leading order using the MadGraph5_aMC@NLO framework"
+        authors: "A. Safronov, C. Flore, D. Kikola, A. Kusina, J.-P. Lansberg, O. Mattelaer, H.-S. Shao"
+        journal: "PoS ICHEP2022 (2022) 494"
+        year: 2022
+        arxiv: ""
+        doi: "10.22323/1.414.0494"
+        note: ""
+
+      - title: "The Effective Vector Boson Approximation in high-energy muon collisions"
+        authors: "R. Ruiz, A. Costantini, F. Maltoni, O. Mattelaer"
+        journal: "JHEP 06 (2022) 114"
+        year: 2021
+        arxiv: "2111.02442"
+        doi: "10.1007/JHEP06(2022)114"
+        note: ""
+
+      - title: "Lepton collisions in MadGraph5_aMC@NLO"
+        authors: "S. Frixione, O. Mattelaer, M. Zaro, X. Zhao"
+        journal: ""
+        year: 2021
+        arxiv: "2108.10261"
+        doi: ""
+        note: ""
+
+      - title: "Event generation for beam dump experiments"
+        authors: "L. Buonocore, C. Frugiuele, F. Maltoni, O. Mattelaer, F. Tramontano"
+        journal: "JHEP 05 (2019) 028"
+        year: 2018
+        arxiv: "1812.06771"
+        doi: "10.1007/JHEP05(2019)028"
+        note: ""
+
+      - title: "{MadGraph5\\_AMC@NLO} and top pair production at a Linear Collider"
+        authors: "O. Mattelaer"
+        journal: "Nuovo Cim. C 037 (2014) 61"
+        year: 2014
+        arxiv: ""
+        doi: "10.1393/ncc/i2014-11737-y"
+        note: ""
+
+
+  - section: "Tools"
+    id: "pubs-tools"
+    papers:
+      - title: "MadSpin2: automated spin-entangled decays of heavy resonances via the spin-density matrix formalism"
+        authors: "S. Argyropoulos, V. Durupt, O. Mattelaer"
+        journal: ""
+        year: 2026
+        arxiv: "2609.02794"
+        doi: ""
+        note: "Submitted"
+
+      - title: "MadAgents"
+        authors: "T. Plehn, D. Schiller, N. Schmal"
+        journal: ""
+        year: 2026
+        arxiv: "2601.21015"
+        doi: "10.21468/SciPostPhysCodeb.86"
+        note: "Submitted"
+
+      - title: "Automated computation of spin-density matrices and quantum observables for collider physics"
+        authors: "V. Durupt, F. Maltoni, O. Mattelaer"
+        journal: "JHEP 04 (2026) 103"
+        year: 2025
+        arxiv: "2510.17730"
+        doi: "10.1007/JHEP04(2026)103"
+        note: ""
+
+      - title: "Automated simulations beyond the Standard Model: supersymmetry"
+        authors: "S. Frixione, B. Fuks, V. Hirschi, K. Mawatari, H.-S. Shao, P. A. Sunder, M. Zaro"
+        journal: "JHEP 12 (2019) 008"
+        year: 2019
+        arxiv: "1907.04898"
+        doi: "10.1007/JHEP12(2019)008"
+        note: ""
+
+      - title: "On the maximal use of Monte Carlo samples: re-weighting events at NLO accuracy"
+        authors: "O. Mattelaer"
+        journal: "Eur. Phys. J. C 76 (2016) 674"
+        year: 2016
+        arxiv: "1607.00763"
+        doi: "10.1140/epjc/s10052-016-4533-7"
+        note: ""
+
+      - title: "Monte Carlo tools for studies of non-standard electroweak gauge boson interactions in multi-boson processes: A Snowmass White Paper"
+        authors: "C. Degrande, O. Eboli, B. Feigl, B. Jäger, W. Kilian, O. Mattelaer, M. Rauch, J. Reuter, M. Sekulla, D. Wackeroth"
+        journal: ""
+        year: 2013
+        arxiv: "1309.7890"
+        doi: ""
+        note: ""
+
+      - title: "Automatic spin-entangled decays of heavy resonances in Monte Carlo simulations"
+        authors: "P. Artoisenet, R. Frederix, O. Mattelaer, R. Rietkerk"
+        journal: "JHEP 03 (2013) 015"
+        year: 2012
+        arxiv: "1212.3460"
+        doi: "10.1007/JHEP03(2013)015"
+        note: ""
+
+      - title: "From Lagrangians to Events: Computer Tutorial at the MC4BSM-2012 Workshop"
+        authors: "S. Ask, N. D. Christensen, C. Duhr, C. Grojean, S. Hoeche, K. Matchev, O. Mattelaer, S. Mrenna, A. Papaefstathiou, M. Park, M. Perelstein, P. Skands"
+        journal: ""
+        year: 2012
+        arxiv: "1209.0297"
+        doi: ""
+        note: ""
+
+
+  - section: "MadDM"
+    id: "pubs-maddm"
+    papers:
+      - title: "Studying dark matter with MadDM: lines and loops"
+        authors: "D. Massaro, C. Arina, J. Heisig, F. Maltoni, O. Mattelaer"
+        journal: "J. Phys. Conf. Ser. 2156 (2021) 012073"
+        year: 2021
+        arxiv: "2111.06769"
+        doi: "10.1088/1742-6596/2156/1/012073"
+        note: ""
+
+      - title: "Indirect dark-matter detection with MadDM v3.2 – Lines and Loops"
+        authors: "C. Arina, J. Heisig, F. Maltoni, D. Massaro, O. Mattelaer"
+        journal: "Eur. Phys. J. C 83 (2023) 241"
+        year: 2021
+        arxiv: "2107.04598"
+        doi: "10.1140/epjc/s10052-023-11377-2"
+        note: ""
+
+      - title: "Studying dark matter with MadDM 3.1: a short user guide"
+        authors: "C. Arina, J. Heisig, F. Maltoni, L. Mantani, D. Massaro, O. Mattelaer, G. Mohlabeng"
+        journal: "PoS TOOLS2020 (2021) 009"
+        year: 2020
+        arxiv: "2012.09016"
+        doi: "10.22323/1.392.0009"
+        note: ""
+
+      - title: "MadDM v.3.0: a Comprehensive Tool for Dark Matter Studies"
+        authors: "F. Ambrogi, C. Arina, M. Backovic, J. Heisig, F. Maltoni, L. Mantani, O. Mattelaer, G. Mohlabeng"
+        journal: "Phys. Dark Univ. 24 (2019) 100249"
+        year: 2018
+        arxiv: "1804.00044"
+        doi: "10.1016/j.dark.2018.11.009"
+        note: ""
+
+      - title: "MadDM: New dark matter tool in the LHC era"
+        authors: "M. Backovic, A. Martini, K. Kong, O. Mattelaer, G. Mohlabeng"
+        journal: "AIP Conf. Proc. 1743 (2016) 060001"
+        year: 2015
+        arxiv: "1509.03683"
+        doi: "10.1063/1.4953318"
+        note: ""
+
+      - title: "Direct Detection of Dark Matter with MadDM v.2.0"
+        authors: "M. Backović, A. Martini, O. Mattelaer, K. Kong, G. Mohlabeng"
+        journal: "Phys. Dark Univ. 9-10 37"
+        year: 2015
+        arxiv: "1505.04190"
+        doi: "10.1016/j.dark.2015.09.001"
+        note: ""
+
+
+  - section: "MadWeight and the matrix-element method"
+    id: "pubs-madweight"
+    papers:
+      - title: "Towards a generic implementation of matrix-element maximisation as a classifier in particle physics"
+        authors: "S. von Buddenbrock, O. Mattelaer, M. Spannowsky"
+        journal: ""
+        year: 2019
+        arxiv: "1908.05286"
+        doi: ""
+        note: ""
+
+      - title: "Searching for processes with invisible particles using a matrix element-based method"
+        authors: "D. E. Ferreira de Lima, O. Mattelaer, M. Spannowsky"
+        journal: "Phys. Lett. B 787 (2018) 100"
+        year: 2017
+        arxiv: "1712.03266"
+        doi: "10.1016/j.physletb.2018.10.044"
+        note: ""
+
+      - title: "Unravelling t\\overlineth via the Matrix Element Method"
+        authors: "P. Artoisenet, P. de Aquino, F. Maltoni, O. Mattelaer"
+        journal: "Phys. Rev. Lett. 111 (2013) 091802"
+        year: 2013
+        arxiv: "1304.6414"
+        doi: "10.1103/PhysRevLett.111.091802"
+        note: ""
+
+      - title: "Determination of differential cross sections from t anti-t fully leptonic, using the matrix element method"
+        authors: "A. Pin, O. Mattelaer"
+        journal: "Nuovo Cim. C 035N3 (2012) 229"
+        year: 2012
+        arxiv: ""
+        doi: "10.1393/ncc/i2012-11254-1"
+        note: ""
+
+      - title: "A new approach to matrix element re-weighting"
+        authors: "O. Mattelaer"
+        journal: ""
+        year: 2011
+        arxiv: ""
+        doi: ""
+        note: "PhD thesis"
+
+      - title: "The Matrix Element Method and QCD Radiation"
+        authors: "J. Alwall, A. Freitas, O. Mattelaer"
+        journal: "Phys. Rev. D 83 (2011) 074010"
+        year: 2010
+        arxiv: "1010.2263"
+        doi: "10.1103/PhysRevD.83.074010"
+        note: ""
+
+      - title: "Automation of the matrix element reweighting method"
+        authors: "P. Artoisenet, V. Lemaitre, F. Maltoni, O. Mattelaer"
+        journal: "JHEP 12 (2010) 068"
+        year: 2010
+        arxiv: "1007.3300"
+        doi: "10.1007/JHEP12(2010)068"
+        note: ""
+
+      - title: "Measuring Sparticles with the Matrix Element"
+        authors: "J. Alwall, A. Freitas, O. Mattelaer"
+        journal: "AIP Conf. Proc. 1200 (2010) 442"
+        year: 2009
+        arxiv: "0910.2522"
+        doi: "10.1063/1.3327611"
+        note: ""
+
+      - title: "MadWeight: Automatic event reweighting with matrix elements"
+        authors: "P. Artoisenet, O. Mattelaer"
+        journal: "PoS CHARGED2008 (2008) 025"
+        year: 2008
+        arxiv: ""
+        doi: "10.22323/1.073.0025"
+        note: ""
+
+
+  - section: "Physics applications"
+    id: "pubs-physics"
+    papers:
+      - title: "Automated Neutrino Jet and Top Jet Predictions at Next-to-Leading-Order with Parton Shower Matching in Effective Left-Right Symmetric Models"
+        authors: "O. Mattelaer, M. Mitra, R. Ruiz"
+        journal: ""
+        year: 2016
+        arxiv: "1610.08985"
+        doi: ""
+        note: ""
+
+      - title: "Fully-Automated Precision Predictions for Heavy Neutrino Production Mechanisms at Hadron Colliders"
+        authors: "C. Degrande, O. Mattelaer, R. Ruiz, J. Turner"
+        journal: "Phys. Rev. D 94 (2016) 053002"
+        year: 2016
+        arxiv: "1602.06957"
+        doi: "10.1103/PhysRevD.94.053002"
+        note: ""
+
+      - title: "Dark matter production through loop-induced processes at the LHC: the s-channel mediator case"
+        authors: "O. Mattelaer, E. Vryonidou"
+        journal: "Eur. Phys. J. C 75 (2015) 436"
+        year: 2015
+        arxiv: "1508.00564"
+        doi: "10.1140/epjc/s10052-015-3665-5"
+        note: ""
+
+      - title: "Higgs pair production at the LHC with NLO and parton-shower effects"
+        authors: "R. Frederix, S. Frixione, V. Hirschi, F. Maltoni, O. Mattelaer, P. Torrielli, E. Vryonidou, M. Zaro"
+        journal: "Phys. Lett. B 732 (2014) 30073"
+        year: 2014
+        arxiv: "1401.7340"
+        doi: "10.1016/j.physletb.2014.03.026"
+        note: ""
 
 external:
   - title: "Herwig 7.0 / Herwig++ 3.0 release note"

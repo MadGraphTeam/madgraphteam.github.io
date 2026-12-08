@@ -17,93 +17,35 @@ subtitle: Papers by and for the MadGraph collaboration.
 
   <div class="pub-tab-panel active" id="tab-main" role="tabpanel">
     <div class="publications-list">
-      {% assign pubs_main = site.data.publications.main %}
-      {% for pub in pubs_main %}
-      <article class="publication-item" {% if pub.arxiv != '' %}id="pub-{{ pub.arxiv | replace: '/', '-' }}"{% endif %}>
-        <div class="pub-header">
-          <span class="pub-year">{{ pub.year }}</span>
-          <h2 class="pub-title">{{ pub.title }}</h2>
-        </div>
-        <p class="pub-authors">{{ pub.authors }}</p>
-        <div class="pub-meta">
-          {% if pub.journal and pub.journal != '' %}<span class="pub-journal">{{ pub.journal }}</span>{% endif %}
-          {% if pub.note and pub.note != '' %}<span class="pub-note">{{ pub.note }}</span>{% endif %}
-          {% if pub.arxiv and pub.arxiv != '' %}
-          <a href="https://arxiv.org/abs/{{ pub.arxiv }}" class="pub-link" target="_blank" rel="noopener noreferrer">
-            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-            arXiv:{{ pub.arxiv }}
-          </a>
-          {% endif %}
-          {% if pub.doi and pub.doi != '' %}
-          <a href="https://doi.org/{{ pub.doi }}" class="pub-link" target="_blank" rel="noopener noreferrer">
-            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-            DOI
-          </a>
-          {% endif %}
-        </div>
-      </article>
+      {% for pub in site.data.publications.main %}
+      {% include publication.html pub=pub %}
       {% endfor %}
     </div>
   </div>
 
   <div class="pub-tab-panel" id="tab-contributing" role="tabpanel">
-    <div class="publications-list">
-      {% assign pubs_contributing = site.data.publications.contributing %}
-      {% for pub in pubs_contributing %}
-      <article class="publication-item" {% if pub.arxiv != '' %}id="pub-{{ pub.arxiv | replace: '/', '-' }}"{% endif %}>
-        <div class="pub-header">
-          <span class="pub-year">{{ pub.year }}</span>
-          <h2 class="pub-title">{{ pub.title }}</h2>
-        </div>
-        <p class="pub-authors">{{ pub.authors }}</p>
-        <div class="pub-meta">
-          {% if pub.journal and pub.journal != '' %}<span class="pub-journal">{{ pub.journal }}</span>{% endif %}
-          {% if pub.note and pub.note != '' %}<span class="pub-note">{{ pub.note }}</span>{% endif %}
-          {% if pub.arxiv and pub.arxiv != '' %}
-          <a href="https://arxiv.org/abs/{{ pub.arxiv }}" class="pub-link" target="_blank" rel="noopener noreferrer">
-            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-            arXiv:{{ pub.arxiv }}
-          </a>
-          {% endif %}
-          {% if pub.doi and pub.doi != '' %}
-          <a href="https://doi.org/{{ pub.doi }}" class="pub-link" target="_blank" rel="noopener noreferrer">
-            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-            DOI
-          </a>
-          {% endif %}
-        </div>
-      </article>
-      {% endfor %}
-    </div>
+    {% assign sections = site.data.publications.contributing %}
+    <nav class="pub-section-nav" aria-label="Topics">
+      {% for sec in sections %}{% if sec.papers.size > 0 %}
+      <a href="#{{ sec.id }}">{{ sec.section }} <span class="pub-section-count">{{ sec.papers | size }}</span></a>
+      {% endif %}{% endfor %}
+    </nav>
+    {% for sec in sections %}{% if sec.papers.size > 0 %}
+    <section class="pub-section" id="{{ sec.id }}">
+      <h2 class="pub-section-title">{{ sec.section }}</h2>
+      <div class="publications-list">
+        {% for pub in sec.papers %}
+        {% include publication.html pub=pub %}
+        {% endfor %}
+      </div>
+    </section>
+    {% endif %}{% endfor %}
   </div>
 
   <div class="pub-tab-panel" id="tab-external" role="tabpanel">
     <div class="publications-list">
-      {% assign pubs_external = site.data.publications.external %}
-      {% for pub in pubs_external %}
-      <article class="publication-item" {% if pub.arxiv != '' %}id="pub-{{ pub.arxiv | replace: '/', '-' }}"{% endif %}>
-        <div class="pub-header">
-          <span class="pub-year">{{ pub.year }}</span>
-          <h2 class="pub-title">{{ pub.title }}</h2>
-        </div>
-        <p class="pub-authors">{{ pub.authors }}</p>
-        <div class="pub-meta">
-          {% if pub.journal and pub.journal != '' %}<span class="pub-journal">{{ pub.journal }}</span>{% endif %}
-          {% if pub.note and pub.note != '' %}<span class="pub-note">{{ pub.note }}</span>{% endif %}
-          {% if pub.arxiv and pub.arxiv != '' %}
-          <a href="https://arxiv.org/abs/{{ pub.arxiv }}" class="pub-link" target="_blank" rel="noopener noreferrer">
-            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-            arXiv:{{ pub.arxiv }}
-          </a>
-          {% endif %}
-          {% if pub.doi and pub.doi != '' %}
-          <a href="https://doi.org/{{ pub.doi }}" class="pub-link" target="_blank" rel="noopener noreferrer">
-            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-            DOI
-          </a>
-          {% endif %}
-        </div>
-      </article>
+      {% for pub in site.data.publications.external %}
+      {% include publication.html pub=pub %}
       {% endfor %}
     </div>
   </div>
@@ -142,9 +84,15 @@ subtitle: Papers by and for the MadGraph collaboration.
     if (!hash) return;
     if (hash.startsWith('pub-')) {
       highlightPub(hash);
-    } else {
-      var valid = Array.from(buttons).some(function(b) { return b.dataset.tab === hash; });
-      if (valid) activate(hash);
+      return;
+    }
+    var valid = Array.from(buttons).some(function(b) { return b.dataset.tab === hash; });
+    if (valid) { activate(hash); return; }
+    var el = document.getElementById(hash);
+    var panel = el && el.closest('.pub-tab-panel');
+    if (panel) {
+      activate(panel.id.replace('tab-', ''));
+      requestAnimationFrame(function() { el.scrollIntoView({ block: 'start' }); });
     }
   }
 

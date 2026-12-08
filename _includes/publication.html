@@ -1,0 +1,24 @@
+{%- comment -%} One publication entry. Usage: {% include publication.html pub=pub %} {%- endcomment -%}
+<article class="publication-item" {% if include.pub.arxiv and include.pub.arxiv != '' %}id="pub-{{ include.pub.arxiv | replace: '/', '-' }}"{% endif %}>
+  <div class="pub-header">
+    <span class="pub-year">{{ include.pub.year }}</span>
+    <h3 class="pub-title">{{ include.pub.title }}</h3>
+  </div>
+  <p class="pub-authors">{{ include.pub.authors }}</p>
+  <div class="pub-meta">
+    {% if include.pub.journal and include.pub.journal != '' %}<span class="pub-journal">{{ include.pub.journal }}</span>{% endif %}
+    {% if include.pub.note and include.pub.note != '' %}<span class="pub-note">{{ include.pub.note }}</span>{% endif %}
+    {% if include.pub.arxiv and include.pub.arxiv != '' %}
+    <a href="https://arxiv.org/abs/{{ include.pub.arxiv }}" class="pub-link" target="_blank" rel="noopener noreferrer">
+      <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+      arXiv:{{ include.pub.arxiv }}
+    </a>
+    {% endif %}
+    {% if include.pub.doi and include.pub.doi != '' %}
+    <a href="https://doi.org/{{ include.pub.doi }}" class="pub-link" target="_blank" rel="noopener noreferrer">
+      <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+      DOI
+    </a>
+    {% endif %}
+  </div>
+</article>
