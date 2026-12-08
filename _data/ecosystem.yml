@@ -12,9 +12,9 @@ groups:
   - group: "Codes"
     id: "codes"
     items:
-      - name: "MadGraph"
-        what: "Process generation and the overall framework"
-        refs: ["1405.0301", "1106.0522", "0706.2334", "hep-ph/9401258"]
+      - name: "MadGraph releases"
+        what: "The main release papers, from the first MadGraph to MadGraph5_aMC@NLO"
+        refs: ["1405.0301", "1106.0522", "0706.2334", "hep-ph/0208156", "hep-ph/9401258"]
 
       - name: "MadMatrix"
         what: "Matrix elements on vector CPUs and GPUs"
@@ -88,13 +88,13 @@ groups:
 
       - name: "MadBoard"
         what: "Interactive web interface"
-        mg7: ["Theo Heimel", "Olivier Mattelaer", "Tilman Plehn"]
+        mg7: ["Theo Heimel"]
         url: "https://github.com/MadGraphTeam/MadBoard"
 
       - name: "MadAgents"
         what: "Agentic support for MadGraph users"
         refs: ["2601.21015"]
-        mg7: ["Theo Heimel", "Olivier Mattelaer", "Tilman Plehn"]
+        mg7: ["Tilman Plehn"]
         url: "https://github.com/MadGraphTeam/MadAgents"
 
   - group: "Features"
@@ -213,4 +213,4 @@ groups:
 
       - name: "MadFlow"
         what: "Event generation on GPUs with machine-learning frameworks"
-        refs: ["2106.10279"]
+        refs: ["2106.10279", "2105.10529"]

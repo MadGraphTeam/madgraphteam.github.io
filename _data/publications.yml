@@ -312,6 +312,22 @@ contributing:
         doi: "10.1051/epjconf/202125103045"
         note: ""
 
+      - title: "MadFlow: automating Monte Carlo simulation on GPU for particle physics processes"
+        authors: "S. Carrazza, J. Cruz-Martinez, M. Rossi, M. Zaro"
+        journal: "Eur. Phys. J. C 81 (2021) 656"
+        year: 2021
+        arxiv: "2106.10279"
+        doi: ""
+        note: ""
+
+      - title: "MadFlow: towards the automation of Monte Carlo simulation on GPU for particle physics processes"
+        authors: "S. Carrazza, J. Cruz-Martinez, M. Rossi, M. Zaro"
+        journal: "EPJ Web Conf. 251 (2021) 03022"
+        year: 2021
+        arxiv: "2105.10529"
+        doi: ""
+        note: ""
+
       - title: "Speeding up MadGraph5_aMC@NLO"
         authors: "O. Mattelaer, K. Ostrolenk"
         journal: "Eur. Phys. J. C 81 (2021) 435"
@@ -921,6 +937,22 @@ contributing:
         note: ""
 
 external:
+  - title: "PineAPPL: combining EW and QCD corrections for fast evaluation of LHC processes"
+    authors: "S. Carrazza, E. R. Nocera, C. Schwan, M. Zaro"
+    journal: "JHEP 12 (2020) 108"
+    year: 2020
+    arxiv: "2008.12789"
+    doi: ""
+    note: ""
+
+  - title: "Automated one-loop computations in the standard model effective field theory"
+    authors: "C. Degrande, G. Durieux, F. Maltoni, K. Mimasu, E. Vryonidou, C. Zhang"
+    journal: "Phys. Rev. D 103 (2021) 096024"
+    year: 2020
+    arxiv: "2008.11743"
+    doi: ""
+    note: ""
+
   - title: "Herwig 7.0 / Herwig++ 3.0 release note"
     authors: "J. Bellm, S. Gieseke, D. Grellscheid, S. Plätzer et al."
     journal: "Eur. Phys. J. C 76 (2016) 196"
@@ -943,6 +975,22 @@ external:
     year: 2015
     arxiv: "1410.3012"
     doi: "10.1016/j.cpc.2015.01.024"
+    note: ""
+
+  - title: "aMCfast: automation of fast NLO computations for PDF fits"
+    authors: "V. Bertone, R. Frederix, S. Frixione, J. Rojo, M. Sutton"
+    journal: "JHEP 08 (2014) 166"
+    year: 2014
+    arxiv: "1406.7693"
+    doi: ""
+    note: ""
+
+  - title: "Automatic evaluation of UV and R2 terms for beyond the Standard Model Lagrangians: a proof-of-principle"
+    authors: "C. Degrande"
+    journal: "Comput. Phys. Commun. 197 (2015) 239"
+    year: 2014
+    arxiv: "1406.3030"
+    doi: ""
     note: ""
 
   - title: "FeynRules 2.0 — A complete toolbox for tree-level phenomenology"
