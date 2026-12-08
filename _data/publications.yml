@@ -332,6 +332,14 @@ contributing:
         doi: ""
         note: "Submitted"
 
+      - title: "Neural Control Variates at LO and NLO"
+        authors: "T. Heimel, T. Plehn, R. Revelli, S. Vent, R. Winterhalder"
+        journal: ""
+        year: 2026
+        arxiv: "2607.23591"
+        doi: ""
+        note: ""
+
       - title: "MadSpace -- Event Generation for the Era of GPUs and ML"
         authors: "T. Heimel, O. Mattelaer, R. Winterhalder"
         journal: ""

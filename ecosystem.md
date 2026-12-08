@@ -19,7 +19,7 @@ subtitle: The codes and physics features of MadGraph7, its plugins and associate
   </nav>
 
   <div class="pub-tab-panel active" id="tab-components" role="tabpanel">
-    <p class="eco-note">Names are taken from records: the authors of each paper, and the contributors named in the section footnotes of the MadGraph7 paper. Papers are listed oldest first.</p>
+    <p class="eco-note">Names are taken from records: the authors of each paper, and the contributors named in the section footnotes of the MadGraph7 paper. Papers are listed newest first.</p>
     {% for g in groups %}
     <section class="eco-group" id="{{ g.id }}">
       <h2 class="pub-section-title">{{ g.group }}</h2>
