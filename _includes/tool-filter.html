@@ -1,0 +1,30 @@
+{%- comment -%}
+Filter a page by an Ecosystem tool id from the URL, e.g. /team/?tool=madnis.
+Usage: {% include tool-filter.html items=".person-card" what="Contributors to" all="Show everyone" %}
+Elements to filter carry data-tools="id1 id2". The banner element is #tool-filter.
+{%- endcomment -%}
+<script type="application/json" id="tool-names">{ {% for g in site.data.ecosystem.groups %}{% for it in g.items %}"{{ it.id }}": "{{ it.name }}"{% unless forloop.last %}, {% endunless %}{% endfor %}{% unless forloop.last %}, {% endunless %}{% endfor %} }</script>
+<script>
+(function() {
+  var tool = new URLSearchParams(location.search).get('tool');
+  if (!tool) return;
+  var names = JSON.parse(document.getElementById('tool-names').textContent);
+  var name = names[tool] || tool;
+  var items = document.querySelectorAll('{{ include.items }}');
+  var n = 0;
+  items.forEach(function(el) {
+    var match = (el.dataset.tools || '').split(' ').indexOf(tool) !== -1;
+    el.hidden = !match;
+    if (match) n++;
+  });
+  document.documentElement.classList.add('is-tool-filtered');
+  var banner = document.getElementById('tool-filter');
+  banner.querySelector('.tool-filter-text').textContent = '{{ include.what }} ' + name + ' (' + n + ')';
+  banner.querySelector('.tool-filter-about').href = '{{ "/ecosystem/" | relative_url }}#' + tool;
+  banner.querySelector('.tool-filter-about').textContent = 'About ' + name;
+  banner.querySelector('.tool-filter-all').href = location.pathname;
+  banner.querySelector('.tool-filter-all').textContent = '{{ include.all }}';
+  banner.hidden = false;
+  document.dispatchEvent(new CustomEvent('toolfilter', { detail: { tool: tool } }));
+})();
+</script>

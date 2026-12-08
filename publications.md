@@ -4,6 +4,8 @@ title: Publications
 subtitle: Papers by and for the MadGraph collaboration.
 ---
 
+{% include tool-filter-banner.html %}
+
 <div class="pub-tabs">
 
   <nav class="pub-tab-nav" role="tablist" aria-label="Publication categories">
@@ -107,3 +109,26 @@ subtitle: Papers by and for the MadGraph collaboration.
   window.addEventListener('hashchange', handleHash);
 })();
 </script>
+
+{% include tool-filter.html items=".publication-item" what="Publications on" all="Show all publications" %}
+<script>
+(function() {
+  if (!document.documentElement.classList.contains('is-tool-filtered')) return;
+  // show every tab that has a match, with its tab label as heading, and hide empty sections
+  document.querySelectorAll('.pub-section').forEach(function(sec) {
+    sec.hidden = !sec.querySelector('.publication-item:not([hidden])');
+  });
+  document.querySelectorAll('.pub-tab-panel').forEach(function(panel) {
+    var has = !!panel.querySelector('.publication-item:not([hidden])');
+    panel.classList.toggle('has-match', has);
+    if (has) {
+      var btn = document.querySelector('.pub-tab-btn[data-tab="' + panel.id.replace('tab-', '') + '"]');
+      var h = document.createElement('h2');
+      h.className = 'pub-section-title tool-filter-heading';
+      h.textContent = btn ? btn.textContent : '';
+      panel.insertBefore(h, panel.firstChild);
+    }
+  });
+})();
+</script>
+

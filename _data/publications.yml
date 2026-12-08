@@ -6,6 +6,7 @@ main:
     arxiv: ""
     doi: ""
     note: "In preparation"
+    tools: ["madgraph"]
 
   - title: "The automation of next-to-leading order electroweak calculations"
     authors: "R. Frederix, S. Frixione, V. Hirschi, D. Pagani, H.-S. Shao, M. Zaro"
@@ -14,6 +15,7 @@ main:
     arxiv: "1804.10017"
     doi: "10.1007/JHEP07(2018)185"
     note: ""
+    tools: ["nlo-ew"]
 
   - title: "The automated computation of tree-level and next-to-leading order differential cross sections, and their matching to parton showers"
     authors: "J. Alwall, R. Frederix, S. Frixione, V. Hirschi, F. Maltoni, O. Mattelaer, H.-S. Shao, T. Stelzer, P. Torrielli, M. Zaro"
@@ -22,6 +24,7 @@ main:
     arxiv: "1405.0301"
     doi: "10.1007/JHEP07(2014)079"
     note: ""
+    tools: ["madgraph"]
 
   - title: "MadGraph 5: Going Beyond"
     authors: "J. Alwall, M. Herquet, F. Maltoni, O. Mattelaer, T. Stelzer"
@@ -30,6 +33,7 @@ main:
     arxiv: "1106.0522"
     doi: "10.1007/JHEP06(2011)128"
     note: ""
+    tools: ["madgraph"]
 
   - title: "MadGraph/MadEvent v4: The New Web Generation"
     authors: "J. Alwall, P. Demin, S. de Visscher, R. Frederix, M. Herquet, F. Maltoni, T. Plehn, D. L. Rainwater, T. Stelzer"
@@ -38,6 +42,7 @@ main:
     arxiv: "0706.2334"
     doi: "10.1088/1126-6708/2007/09/028"
     note: ""
+    tools: ["madgraph"]
 
   - title: "MadEvent: Automatic Event Generation with MadGraph"
     authors: "F. Maltoni, T. Stelzer"
@@ -46,6 +51,7 @@ main:
     arxiv: "hep-ph/0208156"
     doi: "10.1088/1126-6708/2003/02/027"
     note: ""
+    tools: ["madgraph", "madevent"]
 
   - title: "Automatic Generation of Tree Level Helicity Amplitudes"
     authors: "T. Stelzer, W. F. Long"
@@ -54,6 +60,7 @@ main:
     arxiv: "hep-ph/9401258"
     doi: "10.1016/0010-4655(94)90084-1"
     note: ""
+    tools: ["madgraph"]
 
 contributing:
 
@@ -67,6 +74,7 @@ contributing:
         arxiv: "2610.10729"
         doi: ""
         note: ""
+        tools: ["amplicol"]
 
       - title: "Bound-state production in MadGraph5_aMC@NLO"
         authors: "A. Colpani Serri, C. A. Flett, J.-P. Lansberg, O. Mattelaer, H.-S. Shao, L. Simon"
@@ -75,6 +83,7 @@ contributing:
         arxiv: "2609.17337"
         doi: ""
         note: ""
+        tools: ["onia"]
 
       - title: "Automated NRQCD and NRQED simulations of quarkonium and leptonium production with P-wave states and physical-mass effects"
         authors: "L. Maxia, H.-S. Shao, L. Simon"
@@ -83,6 +92,7 @@ contributing:
         arxiv: "2607.26739"
         doi: ""
         note: ""
+        tools: ["onia"]
 
       - title: "Extensions of MadGraph5_aMC@NLO for bound-state production studies"
         authors: "A. Colpani Serri, C. A. Flett, J.-P. Lansberg, O. Mattelaer, H.-S. Shao, L. Simon"
@@ -91,6 +101,7 @@ contributing:
         arxiv: ""
         doi: "10.22323/1.485.0244"
         note: ""
+        tools: ["onia"]
 
       - title: "Automated event generation for S-wave quarkonium and leptonium production in NRQCD and NRQED"
         authors: "A. Colpani Serri, C. A. Flett, J.-P. Lansberg, O. Mattelaer, H.-S. Shao, L. Simon"
@@ -99,6 +110,7 @@ contributing:
         arxiv: "2510.26773"
         doi: "10.1007/JHEP02(2026)159"
         note: ""
+        tools: ["onia"]
 
       - title: "Automatic generation of helicity amplitudes in the Feynman-diagram gauge"
         authors: "K. Hagiwara, J. Kanzaki, O. Mattelaer, K. Mawatari, Y.-J. Zheng"
@@ -107,6 +119,7 @@ contributing:
         arxiv: "2405.01256"
         doi: "10.1103/PhysRevD.110.056024"
         note: ""
+        tools: ["gauge"]
 
       - title: "UFO 2.0: the ‘Universal Feynman Output’ format"
         authors: "L. Darmé, C. Degrande, C. Duhr, B. Fuks, M. Goodsell, G. Heinrich, V. Hirschi, S. Höche, M. Höfer, J. Isaacson, O. Mattelaer, T. Ohl, et al."
@@ -115,6 +128,7 @@ contributing:
         arxiv: "2304.09883"
         doi: "10.1140/epjc/s10052-023-11780-9"
         note: ""
+        tools: ["ufo"]
 
       - title: "Renormalisation group effects on SMEFT interpretations of LHC data"
         authors: "R. Aoude, F. Maltoni, O. Mattelaer, C. Severi, E. Vryonidou"
@@ -123,6 +137,7 @@ contributing:
         arxiv: "2212.05067"
         doi: "10.1007/JHEP09(2023)191"
         note: ""
+        tools: ["bsm"]
 
       - title: "Improving colour computations in MadGraph5_aMC@NLO and exploring a 1/Nc expansion"
         authors: "A. Lifson, O. Mattelaer"
@@ -131,6 +146,7 @@ contributing:
         arxiv: "2210.07267"
         doi: "10.1140/epjc/s10052-022-11078-2"
         note: ""
+        tools: ["madmatrix"]
 
       - title: "Automated predictions from polarized matrix elements"
         authors: "D. Buarque Franzosi, O. Mattelaer, R. Ruiz, S. Shil"
@@ -139,6 +155,7 @@ contributing:
         arxiv: "1912.01725"
         doi: "10.1007/JHEP04(2020)082"
         note: ""
+        tools: ["polarised"]
 
       - title: "Automated Computation of One-Loop Amplitudes"
         authors: "C. Degrande, V. Hirschi, O. Mattelaer"
@@ -147,6 +164,7 @@ contributing:
         arxiv: ""
         doi: "10.1146/annurev-nucl-101917-020959"
         note: ""
+        tools: ["madloop"]
 
       - title: "Matching next-to-leading order predictions to parton showers in supersymmetric QCD"
         authors: "C. Degrande, B. Fuks, V. Hirschi, J. Proudom, H.-S. Shao"
@@ -155,6 +173,7 @@ contributing:
         arxiv: "1510.00391"
         doi: "10.1016/j.physletb.2016.01.067"
         note: ""
+        tools: ["bsm"]
 
       - title: "Automated event generation for loop-induced processes"
         authors: "V. Hirschi, O. Mattelaer"
@@ -163,6 +182,7 @@ contributing:
         arxiv: "1507.00020"
         doi: "10.1007/JHEP10(2015)146"
         note: ""
+        tools: ["loop-induced"]
 
       - title: "Automated next-to-leading order predictions for new physics at the LHC: the case of colored scalar pair production"
         authors: "C. Degrande, B. Fuks, V. Hirschi, J. Proudom, H.-S. Shao"
@@ -171,6 +191,7 @@ contributing:
         arxiv: "1412.5589"
         doi: "10.1103/PhysRevD.91.094005"
         note: ""
+        tools: ["bsm"]
 
       - title: "Computing decay rates for new physics theories with FeynRules and MadGraph 5_aMC@NLO"
         authors: "J. Alwall, C. Duhr, B. Fuks, O. Mattelaer, D. G. Öztürk, C.-H. Shen"
@@ -179,6 +200,7 @@ contributing:
         arxiv: "1402.1178"
         doi: "10.1016/j.cpc.2015.08.031"
         note: ""
+        tools: ["bsm"]
 
       - title: "Simulating spin-3/2 particles at colliders"
         authors: "N. D. Christensen, P. de Aquino, N. Deutschmann, C. Duhr, B. Fuks, C. Garcia-Cely, O. Mattelaer, K. Mawatari, B. Oexl, Y. Takaesu"
@@ -187,6 +209,7 @@ contributing:
         arxiv: "1308.1668"
         doi: "10.1140/epjc/s10052-013-2580-x"
         note: ""
+        tools: ["bsm"]
 
       - title: "ALOHA: Automatic Libraries Of Helicity Amplitudes for Feynman Diagram Computations"
         authors: "P. de Aquino, W. Link, F. Maltoni, O. Mattelaer, T. Stelzer"
@@ -195,6 +218,7 @@ contributing:
         arxiv: "1108.2041"
         doi: "10.1016/j.cpc.2012.05.004"
         note: ""
+        tools: ["aloha"]
 
       - title: "UFO - The Universal FeynRules Output"
         authors: "C. Degrande, C. Duhr, B. Fuks, D. Grellscheid, O. Mattelaer, T. Reiter"
@@ -203,6 +227,7 @@ contributing:
         arxiv: "1108.2040"
         doi: "10.1016/j.cpc.2012.01.022"
         note: ""
+        tools: ["ufo"]
 
       - title: "HELAS and MadGraph/MadEvent with spin-2 particles"
         authors: "K. Hagiwara, J. Kanzaki, Q. Li, K. Mawatari"
@@ -211,6 +236,7 @@ contributing:
         arxiv: "0805.2554"
         doi: "10.1140/epjc/s10052-008-0663-x"
         note: ""
+        tools: ["bsm"]
 
       - title: "Automatic generation of quarkonium amplitudes in NRQCD"
         authors: "P. Artoisenet, F. Maltoni, T. Stelzer"
@@ -219,6 +245,7 @@ contributing:
         arxiv: "0712.2770"
         doi: "10.1088/1126-6708/2008/02/102"
         note: ""
+        tools: ["onia"]
 
 
   - section: "Hardware acceleration and performance"
@@ -231,6 +258,7 @@ contributing:
         arxiv: "2609.23500"
         doi: ""
         note: ""
+        tools: ["nlo-hardware"]
 
       - title: "A multi-event interface for next-to-leading order calculations in MadGraph5aMC@NLO"
         authors: "R. Frederix, S. Roiser, R. Schöfbeck, Z. Wettersten, M. Zaro"
@@ -239,6 +267,7 @@ contributing:
         arxiv: "2602.09111"
         doi: ""
         note: ""
+        tools: ["nlo-hardware"]
 
       - title: "New GPU developments in the Madgraph CUDACPP plugin: kernel splitting, helicity streams, cuBLAS color sums"
         authors: "A. Valassi"
@@ -247,6 +276,7 @@ contributing:
         arxiv: "2510.05392"
         doi: ""
         note: ""
+        tools: ["madmatrix"]
 
       - title: "Data-parallel leading-order event generation in MadGraph5_aMC@NLO"
         authors: "S. Hageböck, D. Massaro, O. Mattelaer, S. Roiser, A. Valassi, Z. Wettersten"
@@ -255,6 +285,7 @@ contributing:
         arxiv: "2507.21039"
         doi: ""
         note: "Submitted"
+        tools: ["madmatrix"]
 
       - title: "Madgraph on GPUs and vector CPUs: Towards production. The 5-year journey to the first LO release CUDACPP v1.00.00"
         authors: "A. Valassi, T. Childers, S. Hageböck, D. Massaro, O. Mattelaer, N. Nichols, F. Optolowicz, S. Roiser, J. Teig, Z. Wettersten"
@@ -263,6 +294,7 @@ contributing:
         arxiv: "2503.21935"
         doi: "10.1051/epjconf/202533701021"
         note: ""
+        tools: ["madmatrix"]
 
       - title: "Hardware acceleration for next-to-leading order event generation within MadGraph5_aMC@NLO"
         authors: "Z. Wettersten, O. Mattelaer, S. Roiser, A. Valassi, M. Zaro"
@@ -271,6 +303,7 @@ contributing:
         arxiv: "2503.07439"
         doi: "10.1051/epjconf/202533701230"
         note: ""
+        tools: ["nlo-hardware"]
 
       - title: "Acceleration beyond lowest order event generation. An outlook on further parallelism within MadGraph5_aMC@NLO"
         authors: "Z. Wettersten, O. Mattelaer, S. Roiser, R. Schöfbeck, A. Valassi"
@@ -279,6 +312,7 @@ contributing:
         arxiv: "2312.07440"
         doi: "10.1051/epjconf/202429510001"
         note: ""
+        tools: ["nlo-hardware"]
 
       - title: "Madgraph5_aMC@NLO on GPUs and vector CPUs Experience with the first alpha release"
         authors: "S. Hageboeck, T. Childers, W. Hopkins, O. Mattelaer, N. Nichols, S. Roiser, J. Teig, A. Valassi, C. Vuosalo, Z. Wettersten"
@@ -287,6 +321,7 @@ contributing:
         arxiv: "2312.02898"
         doi: "10.1051/epjconf/202429511013"
         note: ""
+        tools: ["madmatrix"]
 
       - title: "Speeding up Madgraph5_aMC@NLO through CPU vectorization and GPU offloading: towards a first alpha release"
         authors: "A. Valassi, T. Childers, L. Field, S. Hageböck, W. Hopkins, O. Mattelaer, N. Nichols, S. Roiser, D. Smith, J. Teig, C. Vuosalo, Z. Wettersten"
@@ -295,6 +330,7 @@ contributing:
         arxiv: "2303.18244"
         doi: "10.1088/1742-6596/3206/1/012130"
         note: ""
+        tools: ["madmatrix"]
 
       - title: "Developments in Performance and Portability for MadGraph5_aMC@NLO"
         authors: "A. Valassi, T. Childers, L. Field, S. Hageboeck, W. Hopkins, O. Mattelaer, N. Nichols, S. Roiser, D. Smith"
@@ -303,6 +339,7 @@ contributing:
         arxiv: "2210.11122"
         doi: "10.22323/1.414.0212"
         note: ""
+        tools: ["madmatrix"]
 
       - title: "Design and engineering of a simplified workflow execution for the MG5aMC event generator on GPUs and vector CPUs"
         authors: "A. Valassi, S. Roiser, O. Mattelaer, S. Hageboeck"
@@ -311,22 +348,7 @@ contributing:
         arxiv: "2106.12631"
         doi: "10.1051/epjconf/202125103045"
         note: ""
-
-      - title: "MadFlow: automating Monte Carlo simulation on GPU for particle physics processes"
-        authors: "S. Carrazza, J. Cruz-Martinez, M. Rossi, M. Zaro"
-        journal: "Eur. Phys. J. C 81 (2021) 656"
-        year: 2021
-        arxiv: "2106.10279"
-        doi: ""
-        note: ""
-
-      - title: "MadFlow: towards the automation of Monte Carlo simulation on GPU for particle physics processes"
-        authors: "S. Carrazza, J. Cruz-Martinez, M. Rossi, M. Zaro"
-        journal: "EPJ Web Conf. 251 (2021) 03022"
-        year: 2021
-        arxiv: "2105.10529"
-        doi: ""
-        note: ""
+        tools: ["madmatrix"]
 
       - title: "Speeding up MadGraph5_aMC@NLO"
         authors: "O. Mattelaer, K. Ostrolenk"
@@ -335,6 +357,7 @@ contributing:
         arxiv: "2102.00773"
         doi: "10.1140/epjc/s10052-021-09204-7"
         note: ""
+        tools: ["madevent"]
 
 
   - section: "LO event generation"
@@ -347,6 +370,7 @@ contributing:
         arxiv: "2610.17177"
         doi: ""
         note: "Submitted"
+        tools: ["madnis"]
 
       - title: "Neural Control Variates at LO and NLO"
         authors: "T. Heimel, T. Plehn, R. Revelli, S. Vent, R. Winterhalder"
@@ -355,6 +379,7 @@ contributing:
         arxiv: "2607.23591"
         doi: ""
         note: ""
+        tools: ["madnis"]
 
       - title: "MadSpace -- Event Generation for the Era of GPUs and ML"
         authors: "T. Heimel, O. Mattelaer, R. Winterhalder"
@@ -363,6 +388,7 @@ contributing:
         arxiv: "2602.06895"
         doi: ""
         note: "Submitted"
+        tools: ["madspace"]
 
       - title: "Event generation with exponential scaling in multiplicity using AmpliCol"
         authors: "R. Frederix, T. Vitos"
@@ -371,6 +397,7 @@ contributing:
         arxiv: "2601.19483"
         doi: "10.1007/JHEP04(2026)192"
         note: ""
+        tools: ["amplicol"]
 
       - title: "Leading-colour-based unweighted event generation for multi-parton tree-level processes"
         authors: "R. Frederix, T. Vitos"
@@ -379,6 +406,7 @@ contributing:
         arxiv: "2409.12128"
         doi: "10.1007/JHEP12(2024)201"
         note: ""
+        tools: ["amplicol"]
 
       - title: "Differentiable MadNIS-Lite"
         authors: "T. Heimel, O. Mattelaer, T. Plehn, R. Winterhalder"
@@ -387,6 +415,7 @@ contributing:
         arxiv: "2408.01486"
         doi: "10.21468/SciPostPhys.18.1.017"
         note: ""
+        tools: ["madnis"]
 
       - title: "The MadNIS reloaded"
         authors: "T. Heimel, N. Huetsch, F. Maltoni, O. Mattelaer, T. Plehn, R. Winterhalder"
@@ -395,6 +424,7 @@ contributing:
         arxiv: "2311.01548"
         doi: "10.21468/SciPostPhys.17.1.023"
         note: ""
+        tools: ["madnis"]
 
       - title: "MadNIS - Neural multi-channel importance sampling"
         authors: "T. Heimel, R. Winterhalder, A. Butter, J. Isaacson, C. Krause, F. Maltoni, O. Mattelaer, T. Plehn"
@@ -403,6 +433,7 @@ contributing:
         arxiv: "2212.06172"
         doi: "10.21468/SciPostPhys.15.4.141"
         note: ""
+        tools: ["madnis"]
 
       - title: "New Developments in MadGraph/MadEvent"
         authors: "J. Alwall, P. Artoisenet, S. de Visscher, C. Duhr, R. Frederix, M. Herquet, O. Mattelaer"
@@ -411,6 +442,7 @@ contributing:
         arxiv: "0809.2410"
         doi: "10.1063/1.3052056"
         note: ""
+        tools: ["madevent"]
 
       - title: "Comparative study of various algorithms for the merging of parton showers and matrix elements in hadronic collisions"
         authors: "J. Alwall, S. Hoche, F. Krauss, N. Lavesson, L. Lonnblad, F. Maltoni, M. L. Mangano, M. Moretti, C. G. Papadopoulos, F. Piccinini, S. Schumann, M. Treccani, J. Winter, M. Worek"
@@ -419,6 +451,7 @@ contributing:
         arxiv: "0706.2569"
         doi: "10.1140/epjc/s10052-007-0490-5"
         note: ""
+        tools: ["mlm"]
 
 
   - section: "NLO computations, matching and merging"
@@ -431,6 +464,7 @@ contributing:
         arxiv: "2611.06769"
         doi: ""
         note: ""
+        tools: ["mcatnlo", "fxfx"]
 
       - title: "MadNIS at NLO"
         authors: "G. De Crescenzo, J. M. Villadamigo, N. Elmer, T. Heimel, T. Plehn, R. Winterhalder, M. Zaro"
@@ -439,6 +473,7 @@ contributing:
         arxiv: "2603.22407"
         doi: ""
         note: ""
+        tools: ["madnis"]
 
       - title: "MC@NLO event generation by reweighting unweighted born events"
         authors: "S. El Farkh, R. Frederix, M. Gouighri"
@@ -447,6 +482,7 @@ contributing:
         arxiv: "2602.18124"
         doi: "10.1140/epjc/s10052-026-16034-y"
         note: ""
+        tools: ["mcatnlo"]
 
       - title: "A new way of reducing negative weights in MC@NLO"
         authors: "R. Frederix, P. Torrielli"
@@ -455,6 +491,7 @@ contributing:
         arxiv: "2310.04160"
         doi: "10.1140/epjc/s10052-023-12243-x"
         note: ""
+        tools: ["mcatnlo"]
 
       - title: "Matrix element corrections in the Pythia8 parton shower in the context of matched simulations at next-to-leading order"
         authors: "S. Frixione, S. Amoroso, S. Mrenna"
@@ -463,6 +500,7 @@ contributing:
         arxiv: "2308.06389"
         doi: "10.1140/epjc/s10052-023-12154-x"
         note: ""
+        tools: ["mcatnlo"]
 
       - title: "On the reduction of negative weights in MC@NLO-type matching procedures"
         authors: "R. Frederix, S. Frixione, S. Prestel, P. Torrielli"
@@ -471,6 +509,7 @@ contributing:
         arxiv: "2002.12716"
         doi: "10.1007/JHEP07(2020)238"
         note: ""
+        tools: ["mcatnlo"]
 
       - title: "Heavy-quark mass effects in Higgs plus jets production"
         authors: "R. Frederix, S. Frixione, E. Vryonidou, M. Wiesemann"
@@ -479,6 +518,7 @@ contributing:
         arxiv: "1604.03017"
         doi: "10.1007/JHEP08(2016)006"
         note: ""
+        tools: ["resummation"]
 
       - title: "Off-shell single-top production at NLO matched to parton showers"
         authors: "R. Frederix, S. Frixione, A. S. Papanastasiou, S. Prestel, P. Torrielli"
@@ -487,6 +527,7 @@ contributing:
         arxiv: "1603.01178"
         doi: "10.1007/JHEP06(2016)027"
         note: ""
+        tools: ["mcatnlo"]
 
       - title: "Automated NNLL + NLO resummation for jet-veto cross sections"
         authors: "T. Becher, R. Frederix, M. Neubert, L. Rothen"
@@ -495,6 +536,7 @@ contributing:
         arxiv: "1412.8408"
         doi: "10.1140/epjc/s10052-015-3368-y"
         note: ""
+        tools: ["resummation"]
 
       - title: "Merging meets matching in MC@NLO"
         authors: "R. Frederix, S. Frixione"
@@ -503,6 +545,7 @@ contributing:
         arxiv: "1209.6215"
         doi: "10.1007/JHEP12(2012)061"
         note: ""
+        tools: ["fxfx"]
 
       - title: "Automation of one-loop QCD corrections"
         authors: "V. Hirschi, R. Frederix, S. Frixione, M. V. Garzelli, F. Maltoni, R. Pittau"
@@ -511,6 +554,7 @@ contributing:
         arxiv: "1103.0621"
         doi: "10.1007/JHEP05(2011)044"
         note: ""
+        tools: ["madloop"]
 
       - title: "NLO QCD corrections in Herwig++ with MC@NLO"
         authors: "S. Frixione, F. Stoeckli, P. Torrielli, B. R. Webber"
@@ -519,6 +563,7 @@ contributing:
         arxiv: "1010.0568"
         doi: "10.1007/JHEP01(2011)053"
         note: ""
+        tools: ["mcatnlo"]
 
       - title: "Matching NLO QCD computations with PYTHIA using MC@NLO"
         authors: "P. Torrielli, S. Frixione"
@@ -527,6 +572,7 @@ contributing:
         arxiv: "1002.4293"
         doi: "10.1007/JHEP04(2010)110"
         note: ""
+        tools: ["mcatnlo"]
 
       - title: "Automation of next-to-leading order computations in QCD: The FKS subtraction"
         authors: "R. Frederix, S. Frixione, F. Maltoni, T. Stelzer"
@@ -535,6 +581,7 @@ contributing:
         arxiv: "0908.4272"
         doi: "10.1088/1126-6708/2009/10/003"
         note: ""
+        tools: ["madfks"]
 
       - title: "Matching NLO QCD computations and parton shower simulations"
         authors: "S. Frixione, B. R. Webber"
@@ -543,6 +590,7 @@ contributing:
         arxiv: "hep-ph/0204244"
         doi: "10.1088/1126-6708/2002/06/029"
         note: ""
+        tools: ["mcatnlo"]
 
       - title: "A General approach to jet cross-sections in QCD"
         authors: "S. Frixione"
@@ -551,6 +599,7 @@ contributing:
         arxiv: "hep-ph/9706545"
         doi: "10.1016/S0550-3213(97)00574-9"
         note: ""
+        tools: ["madfks"]
 
       - title: "Three jet cross-sections to next-to-leading order"
         authors: "S. Frixione, Z. Kunszt, A. Signer"
@@ -559,6 +608,7 @@ contributing:
         arxiv: "hep-ph/9512328"
         doi: "10.1016/0550-3213(96)00110-1"
         note: ""
+        tools: ["madfks"]
 
 
   - section: "NLO EW and mixed QCD–EW corrections"
@@ -571,6 +621,7 @@ contributing:
         arxiv: "2610.08950"
         doi: ""
         note: ""
+        tools: ["ew-sudakov"]
 
       - title: "Double neutral-current corrections to NLO electroweak leptonic cross sections"
         authors: "S. Frixione, F. Maltoni, D. Pagani, M. Zaro"
@@ -579,6 +630,7 @@ contributing:
         arxiv: "2506.10732"
         doi: "10.1007/JHEP10(2025)224"
         note: ""
+        tools: ["nlo-ew"]
 
       - title: "Improving NLO QCD event generators with high-energy EW corrections"
         authors: "D. Pagani, T. Vitos, M. Zaro"
@@ -587,6 +639,7 @@ contributing:
         arxiv: "2309.00452"
         doi: "10.1140/epjc/s10052-024-12836-0"
         note: ""
+        tools: ["ew-sudakov"]
 
       - title: "One-loop electroweak Sudakov logarithms: a revisitation and automation"
         authors: "D. Pagani, M. Zaro"
@@ -595,6 +648,7 @@ contributing:
         arxiv: "2110.03714"
         doi: "10.1007/JHEP02(2022)161"
         note: ""
+        tools: ["ew-sudakov"]
 
       - title: "Automated EW corrections with isolated photons: t t̄ γ, t t̄ γγ and tγj as case studies"
         authors: "D. Pagani, H.-S. Shao, I. Tsinikos, M. Zaro"
@@ -603,6 +657,7 @@ contributing:
         arxiv: "2106.02059"
         doi: "10.1007/JHEP09(2021)155"
         note: ""
+        tools: ["nlo-ew"]
 
 
   - section: "Lepton, photon and asymmetric collisions"
@@ -615,6 +670,7 @@ contributing:
         arxiv: "2504.10104"
         doi: "10.1007/JHEP07(2025)020"
         note: ""
+        tools: ["gamma-upc"]
 
       - title: "Automated NLO calculations for asymmetric hadron-hadron collisions in MadGraph5_aMC@NLO"
         authors: "C. Flore, D. Kikoła, A. Kusina, J.-P. Lansberg, O. Mattelaer, A. Safronov"
@@ -623,6 +679,7 @@ contributing:
         arxiv: "2501.14487"
         doi: "10.1140/epja/s10050-025-01707-1"
         note: ""
+        tools: ["asymmetric"]
 
       - title: "Resolved photoproduction in MadGraph5_aMC@NLO"
         authors: "L. Manna, A. Safronov, C. Flore, D. Kikola, J.-P. Lansberg, O. Mattelaer"
@@ -631,6 +688,7 @@ contributing:
         arxiv: "2410.17061"
         doi: "10.22323/1.469.0185"
         note: ""
+        tools: ["asymmetric"]
 
       - title: "Asymmetric collisions in MadGraph5_aMC@NLO"
         authors: "L. Manna, A. Safronov, C. Flore, D. Kikola, J.-P. Lansberg, O. Mattelaer"
@@ -639,6 +697,7 @@ contributing:
         arxiv: "2401.14741"
         doi: "10.22323/1.449.0274"
         note: ""
+        tools: ["asymmetric"]
 
       - title: "gamma-UPC: automated generation of exclusive photon-photon processes in ultraperipheral proton and nuclear collisions with varying form factors"
         authors: "H.-S. Shao, D. d'Enterria"
@@ -647,6 +706,7 @@ contributing:
         arxiv: "2207.03012"
         doi: "10.1007/JHEP09(2022)248"
         note: ""
+        tools: ["gamma-upc"]
 
       - title: "A tool for automated perturbative cross section computations of asymmetric hadronic collisions at next-to-leading order using the MadGraph5_aMC@NLO framework"
         authors: "A. Safronov, C. Flore, D. Kikola, A. Kusina, J.-P. Lansberg, O. Mattelaer, H.-S. Shao"
@@ -655,6 +715,7 @@ contributing:
         arxiv: ""
         doi: "10.22323/1.414.0494"
         note: ""
+        tools: ["asymmetric"]
 
       - title: "The Effective Vector Boson Approximation in high-energy muon collisions"
         authors: "R. Ruiz, A. Costantini, F. Maltoni, O. Mattelaer"
@@ -663,6 +724,7 @@ contributing:
         arxiv: "2111.02442"
         doi: "10.1007/JHEP06(2022)114"
         note: ""
+        tools: ["eva"]
 
       - title: "Lepton collisions in MadGraph5_aMC@NLO"
         authors: "S. Frixione, O. Mattelaer, M. Zaro, X. Zhao"
@@ -671,6 +733,7 @@ contributing:
         arxiv: "2108.10261"
         doi: ""
         note: ""
+        tools: ["lepton"]
 
       - title: "Event generation for beam dump experiments"
         authors: "L. Buonocore, C. Frugiuele, F. Maltoni, O. Mattelaer, F. Tramontano"
@@ -679,6 +742,7 @@ contributing:
         arxiv: "1812.06771"
         doi: "10.1007/JHEP05(2019)028"
         note: ""
+        tools: ["maddump"]
 
       - title: "MadGraph5_aMC@NLO and top pair production at a Linear Collider"
         authors: "O. Mattelaer"
@@ -687,6 +751,7 @@ contributing:
         arxiv: ""
         doi: "10.1393/ncc/i2014-11737-y"
         note: ""
+        tools: ["lepton"]
 
 
   - section: "Tools"
@@ -699,6 +764,7 @@ contributing:
         arxiv: "2609.02794"
         doi: ""
         note: "Submitted"
+        tools: ["madspin"]
 
       - title: "MadAgents"
         authors: "T. Plehn, D. Schiller, N. Schmal"
@@ -707,6 +773,7 @@ contributing:
         arxiv: "2601.21015"
         doi: "10.21468/SciPostPhysCodeb.86"
         note: "Submitted"
+        tools: ["madagents"]
 
       - title: "Automated computation of spin-density matrices and quantum observables for collider physics"
         authors: "V. Durupt, F. Maltoni, O. Mattelaer"
@@ -715,6 +782,7 @@ contributing:
         arxiv: "2510.17730"
         doi: "10.1007/JHEP04(2026)103"
         note: ""
+        tools: ["quantum"]
 
       - title: "Rapid event extraction and tensorial event adaption"
         authors: "S. Roiser, R. Schöfbeck, Z. Wettersten"
@@ -723,6 +791,7 @@ contributing:
         arxiv: "2510.05100"
         doi: "10.1140/epjc/s10052-025-15108-7"
         note: ""
+        tools: ["madtrex"]
 
       - title: "Automated simulations beyond the Standard Model: supersymmetry"
         authors: "S. Frixione, B. Fuks, V. Hirschi, K. Mawatari, H.-S. Shao, P. A. Sunder, M. Zaro"
@@ -731,6 +800,7 @@ contributing:
         arxiv: "1907.04898"
         doi: "10.1007/JHEP12(2019)008"
         note: ""
+        tools: ["madstr"]
 
       - title: "On the maximal use of Monte Carlo samples: re-weighting events at NLO accuracy"
         authors: "O. Mattelaer"
@@ -739,6 +809,7 @@ contributing:
         arxiv: "1607.00763"
         doi: "10.1140/epjc/s10052-016-4533-7"
         note: ""
+        tools: ["madtrex"]
 
       - title: "Monte Carlo tools for studies of non-standard electroweak gauge boson interactions in multi-boson processes: A Snowmass White Paper"
         authors: "C. Degrande, O. Eboli, B. Feigl, B. Jäger, W. Kilian, O. Mattelaer, M. Rauch, J. Reuter, M. Sekulla, D. Wackeroth"
@@ -755,6 +826,7 @@ contributing:
         arxiv: "1212.3460"
         doi: "10.1007/JHEP03(2013)015"
         note: ""
+        tools: ["madspin"]
 
       - title: "From Lagrangians to Events: Computer Tutorial at the MC4BSM-2012 Workshop"
         authors: "S. Ask, N. D. Christensen, C. Duhr, C. Grojean, S. Hoeche, K. Matchev, O. Mattelaer, S. Mrenna, A. Papaefstathiou, M. Park, M. Perelstein, P. Skands"
@@ -775,6 +847,7 @@ contributing:
         arxiv: "2111.06769"
         doi: "10.1088/1742-6596/2156/1/012073"
         note: ""
+        tools: ["maddm"]
 
       - title: "Indirect dark-matter detection with MadDM v3.2 – Lines and Loops"
         authors: "C. Arina, J. Heisig, F. Maltoni, D. Massaro, O. Mattelaer"
@@ -783,6 +856,7 @@ contributing:
         arxiv: "2107.04598"
         doi: "10.1140/epjc/s10052-023-11377-2"
         note: ""
+        tools: ["maddm"]
 
       - title: "Studying dark matter with MadDM 3.1: a short user guide"
         authors: "C. Arina, J. Heisig, F. Maltoni, L. Mantani, D. Massaro, O. Mattelaer, G. Mohlabeng"
@@ -791,6 +865,7 @@ contributing:
         arxiv: "2012.09016"
         doi: "10.22323/1.392.0009"
         note: ""
+        tools: ["maddm"]
 
       - title: "MadDM v.3.0: a Comprehensive Tool for Dark Matter Studies"
         authors: "F. Ambrogi, C. Arina, M. Backovic, J. Heisig, F. Maltoni, L. Mantani, O. Mattelaer, G. Mohlabeng"
@@ -799,6 +874,7 @@ contributing:
         arxiv: "1804.00044"
         doi: "10.1016/j.dark.2018.11.009"
         note: ""
+        tools: ["maddm"]
 
       - title: "MadDM: New dark matter tool in the LHC era"
         authors: "M. Backovic, A. Martini, K. Kong, O. Mattelaer, G. Mohlabeng"
@@ -807,6 +883,7 @@ contributing:
         arxiv: "1509.03683"
         doi: "10.1063/1.4953318"
         note: ""
+        tools: ["maddm"]
 
       - title: "Direct Detection of Dark Matter with MadDM v.2.0"
         authors: "M. Backović, A. Martini, O. Mattelaer, K. Kong, G. Mohlabeng"
@@ -815,6 +892,7 @@ contributing:
         arxiv: "1505.04190"
         doi: "10.1016/j.dark.2015.09.001"
         note: ""
+        tools: ["maddm"]
 
       - title: "MadDM v.1.0: Computation of Dark Matter Relic Abundance Using MadGraph5"
         authors: "M. Backovic, K. Kong, M. McCaskey"
@@ -823,6 +901,7 @@ contributing:
         arxiv: "1308.4955"
         doi: "10.1016/j.dark.2014.04.001"
         note: ""
+        tools: ["maddm"]
 
 
   - section: "MadWeight and the matrix-element method"
@@ -835,6 +914,7 @@ contributing:
         arxiv: "1908.05286"
         doi: ""
         note: ""
+        tools: ["madweight"]
 
       - title: "Searching for processes with invisible particles using a matrix element-based method"
         authors: "D. E. Ferreira de Lima, O. Mattelaer, M. Spannowsky"
@@ -843,6 +923,7 @@ contributing:
         arxiv: "1712.03266"
         doi: "10.1016/j.physletb.2018.10.044"
         note: ""
+        tools: ["madweight"]
 
       - title: "Unravelling tt̄h via the Matrix Element Method"
         authors: "P. Artoisenet, P. de Aquino, F. Maltoni, O. Mattelaer"
@@ -851,6 +932,7 @@ contributing:
         arxiv: "1304.6414"
         doi: "10.1103/PhysRevLett.111.091802"
         note: ""
+        tools: ["madweight"]
 
       - title: "Determination of differential cross sections from t anti-t fully leptonic, using the matrix element method"
         authors: "A. Pin, O. Mattelaer"
@@ -859,6 +941,7 @@ contributing:
         arxiv: ""
         doi: "10.1393/ncc/i2012-11254-1"
         note: ""
+        tools: ["madweight"]
 
       - title: "A new approach to matrix element re-weighting"
         authors: "O. Mattelaer"
@@ -867,6 +950,7 @@ contributing:
         arxiv: ""
         doi: ""
         note: "PhD thesis"
+        tools: ["madweight"]
 
       - title: "The Matrix Element Method and QCD Radiation"
         authors: "J. Alwall, A. Freitas, O. Mattelaer"
@@ -875,6 +959,7 @@ contributing:
         arxiv: "1010.2263"
         doi: "10.1103/PhysRevD.83.074010"
         note: ""
+        tools: ["madweight"]
 
       - title: "Automation of the matrix element reweighting method"
         authors: "P. Artoisenet, V. Lemaitre, F. Maltoni, O. Mattelaer"
@@ -883,6 +968,7 @@ contributing:
         arxiv: "1007.3300"
         doi: "10.1007/JHEP12(2010)068"
         note: ""
+        tools: ["madweight"]
 
       - title: "Measuring Sparticles with the Matrix Element"
         authors: "J. Alwall, A. Freitas, O. Mattelaer"
@@ -891,6 +977,7 @@ contributing:
         arxiv: "0910.2522"
         doi: "10.1063/1.3327611"
         note: ""
+        tools: ["madweight"]
 
       - title: "MadWeight: Automatic event reweighting with matrix elements"
         authors: "P. Artoisenet, O. Mattelaer"
@@ -899,6 +986,7 @@ contributing:
         arxiv: ""
         doi: "10.22323/1.073.0025"
         note: ""
+        tools: ["madweight"]
 
 
   - section: "Physics applications"
@@ -944,6 +1032,7 @@ external:
     arxiv: "2008.12789"
     doi: ""
     note: ""
+    tools: ["pineappl"]
 
   - title: "Automated one-loop computations in the standard model effective field theory"
     authors: "C. Degrande, G. Durieux, F. Maltoni, K. Mimasu, E. Vryonidou, C. Zhang"
@@ -952,6 +1041,7 @@ external:
     arxiv: "2008.11743"
     doi: ""
     note: ""
+    tools: ["smeft-nlo"]
 
   - title: "Herwig 7.0 / Herwig++ 3.0 release note"
     authors: "J. Bellm, S. Gieseke, D. Grellscheid, S. Plätzer et al."
@@ -984,6 +1074,7 @@ external:
     arxiv: "1406.7693"
     doi: ""
     note: ""
+    tools: ["amcfast"]
 
   - title: "Automatic evaluation of UV and R2 terms for beyond the Standard Model Lagrangians: a proof-of-principle"
     authors: "C. Degrande"
@@ -992,6 +1083,7 @@ external:
     arxiv: "1406.3030"
     doi: ""
     note: ""
+    tools: ["nloct"]
 
   - title: "FeynRules 2.0 — A complete toolbox for tree-level phenomenology"
     authors: "A. Alloul, N. D. Christensen, C. Degrande, C. Duhr, B. Fuks"
@@ -1000,6 +1092,7 @@ external:
     arxiv: "1310.1921"
     doi: "10.1016/j.cpc.2014.04.012"
     note: ""
+    tools: ["feynrules"]
 
   - title: "MadAnalysis 5, a user-friendly framework for collider phenomenology"
     authors: "E. Conte, B. Fuks, G. Serret"
@@ -1008,6 +1101,7 @@ external:
     arxiv: "1206.1599"
     doi: "10.1016/j.cpc.2012.09.009"
     note: ""
+    tools: ["madanalysis5"]
 
   - title: "FastJet user manual"
     authors: "M. Cacciari, G. P. Salam, G. Soyez"
