@@ -156,7 +156,9 @@ people:
   - name: "Paolo Torrielli"
     role: "NLO matching to parton showers"
     affiliations: ["University of Turin"]
+    url: "https://www.df.unito.it/do/docenti.pl/Show?_id=ptorriel#tab-profilo"
     inspire: "https://inspirehep.net/authors/1069198"
+    photo: "/assets/images/team/paolo-torrielli.jpg"
     tools: ["madgraph", "mcatnlo", "fxfx"]
 
   - name: "Andrea Valassi"

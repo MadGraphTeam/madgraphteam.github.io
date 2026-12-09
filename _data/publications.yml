@@ -529,6 +529,15 @@ contributing:
         note: ""
         tools: ["mcatnlo"]
 
+      - title: "A study of multi-jet production in association with an electroweak vector boson"
+        authors: "R. Frederix, S. Frixione, A. Papaefstathiou, S. Prestel, P. Torrielli"
+        journal: "JHEP 02 (2016) 131"
+        year: 2015
+        arxiv: "1511.00847"
+        doi: "10.1007/JHEP02(2016)131"
+        note: ""
+        tools: ["mcatnlo", "fxfx"]
+
       - title: "Automated NNLL + NLO resummation for jet-veto cross sections"
         authors: "T. Becher, R. Frederix, M. Neubert, L. Rothen"
         journal: "Eur. Phys. J. C 75 (2015) 154"
@@ -537,6 +546,15 @@ contributing:
         doi: "10.1140/epjc/s10052-015-3368-y"
         note: ""
         tools: ["resummation"]
+
+      - title: "Higgs production in association with bottom quarks"
+        authors: "M. Wiesemann, R. Frederix, S. Frixione, V. Hirschi, F. Maltoni, P. Torrielli"
+        journal: "JHEP 02 (2015) 132"
+        year: 2014
+        arxiv: "1409.5301"
+        doi: "10.1007/JHEP02(2015)132"
+        note: ""
+        tools: ["mcatnlo"]
 
       - title: "Merging meets matching in MC@NLO"
         authors: "R. Frederix, S. Frixione"
