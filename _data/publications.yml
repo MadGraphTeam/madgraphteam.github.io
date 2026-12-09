@@ -677,6 +677,42 @@ contributing:
         note: ""
         tools: ["nlo-ew"]
 
+      - title: "RIP Hbb̄: how other Higgs production modes conspire to kill a rare signal at the LHC"
+        authors: "D. Pagani, H.-S. Shao, M. Zaro"
+        journal: "JHEP 11 (2020) 036"
+        year: 2020
+        arxiv: "2005.10277"
+        doi: "10.1007/JHEP11(2020)036"
+        note: ""
+        tools: ["nlo-ew"]
+
+      - title: "The complete NLO corrections to dijet hadroproduction"
+        authors: "R. Frederix, S. Frixione, V. Hirschi, D. Pagani, H.-S. Shao, M. Zaro"
+        journal: "JHEP 04 (2017) 076"
+        year: 2016
+        arxiv: "1612.06548"
+        doi: "10.1007/JHEP04(2017)076"
+        note: ""
+        tools: ["nlo-ew"]
+
+      - title: "Electroweak and QCD corrections to top-pair hadroproduction in association with heavy bosons"
+        authors: "S. Frixione, V. Hirschi, D. Pagani, H.-S. Shao, M. Zaro"
+        journal: "JHEP 06 (2015) 184"
+        year: 2015
+        arxiv: "1504.03446"
+        doi: "10.1007/JHEP06(2015)184"
+        note: ""
+        tools: ["nlo-ew"]
+
+      - title: "Weak corrections to Higgs hadroproduction in association with a top-quark pair"
+        authors: "S. Frixione, V. Hirschi, D. Pagani, H.-S. Shao, M. Zaro"
+        journal: "JHEP 09 (2014) 065"
+        year: 2014
+        arxiv: "1407.0823"
+        doi: "10.1007/JHEP09(2014)065"
+        note: ""
+        tools: ["nlo-ew"]
+
 
   - section: "Lepton, photon and asymmetric collisions"
     id: "pubs-collisions"
