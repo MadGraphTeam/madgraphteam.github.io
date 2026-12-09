@@ -130,15 +130,6 @@ contributing:
         note: ""
         tools: ["ufo"]
 
-      - title: "Renormalisation group effects on SMEFT interpretations of LHC data"
-        authors: "R. Aoude, F. Maltoni, O. Mattelaer, C. Severi, E. Vryonidou"
-        journal: "JHEP 09 (2023) 191"
-        year: 2022
-        arxiv: "2212.05067"
-        doi: "10.1007/JHEP09(2023)191"
-        note: ""
-        tools: ["bsm"]
-
       - title: "Improving colour computations in MadGraph5_aMC@NLO and exploring a 1/Nc expansion"
         authors: "A. Lifson, O. Mattelaer"
         journal: "Eur. Phys. J. C 82 (2022) 1144"
@@ -511,15 +502,6 @@ contributing:
         note: ""
         tools: ["mcatnlo"]
 
-      - title: "Heavy-quark mass effects in Higgs plus jets production"
-        authors: "R. Frederix, S. Frixione, E. Vryonidou, M. Wiesemann"
-        journal: "JHEP 08 (2016) 006"
-        year: 2016
-        arxiv: "1604.03017"
-        doi: "10.1007/JHEP08(2016)006"
-        note: ""
-        tools: ["resummation"]
-
       - title: "Off-shell single-top production at NLO matched to parton showers"
         authors: "R. Frederix, S. Frixione, A. S. Papanastasiou, S. Prestel, P. Torrielli"
         journal: "JHEP 06 (2016) 027"
@@ -529,15 +511,6 @@ contributing:
         note: ""
         tools: ["mcatnlo"]
 
-      - title: "A study of multi-jet production in association with an electroweak vector boson"
-        authors: "R. Frederix, S. Frixione, A. Papaefstathiou, S. Prestel, P. Torrielli"
-        journal: "JHEP 02 (2016) 131"
-        year: 2015
-        arxiv: "1511.00847"
-        doi: "10.1007/JHEP02(2016)131"
-        note: ""
-        tools: ["mcatnlo", "fxfx"]
-
       - title: "Automated NNLL + NLO resummation for jet-veto cross sections"
         authors: "T. Becher, R. Frederix, M. Neubert, L. Rothen"
         journal: "Eur. Phys. J. C 75 (2015) 154"
@@ -546,15 +519,6 @@ contributing:
         doi: "10.1140/epjc/s10052-015-3368-y"
         note: ""
         tools: ["resummation"]
-
-      - title: "Higgs production in association with bottom quarks"
-        authors: "M. Wiesemann, R. Frederix, S. Frixione, V. Hirschi, F. Maltoni, P. Torrielli"
-        journal: "JHEP 02 (2015) 132"
-        year: 2014
-        arxiv: "1409.5301"
-        doi: "10.1007/JHEP02(2015)132"
-        note: ""
-        tools: ["mcatnlo"]
 
       - title: "Merging meets matching in MC@NLO"
         authors: "R. Frederix, S. Frixione"
@@ -674,42 +638,6 @@ contributing:
         year: 2021
         arxiv: "2106.02059"
         doi: "10.1007/JHEP09(2021)155"
-        note: ""
-        tools: ["nlo-ew"]
-
-      - title: "RIP Hbb̄: how other Higgs production modes conspire to kill a rare signal at the LHC"
-        authors: "D. Pagani, H.-S. Shao, M. Zaro"
-        journal: "JHEP 11 (2020) 036"
-        year: 2020
-        arxiv: "2005.10277"
-        doi: "10.1007/JHEP11(2020)036"
-        note: ""
-        tools: ["nlo-ew"]
-
-      - title: "The complete NLO corrections to dijet hadroproduction"
-        authors: "R. Frederix, S. Frixione, V. Hirschi, D. Pagani, H.-S. Shao, M. Zaro"
-        journal: "JHEP 04 (2017) 076"
-        year: 2016
-        arxiv: "1612.06548"
-        doi: "10.1007/JHEP04(2017)076"
-        note: ""
-        tools: ["nlo-ew"]
-
-      - title: "Electroweak and QCD corrections to top-pair hadroproduction in association with heavy bosons"
-        authors: "S. Frixione, V. Hirschi, D. Pagani, H.-S. Shao, M. Zaro"
-        journal: "JHEP 06 (2015) 184"
-        year: 2015
-        arxiv: "1504.03446"
-        doi: "10.1007/JHEP06(2015)184"
-        note: ""
-        tools: ["nlo-ew"]
-
-      - title: "Weak corrections to Higgs hadroproduction in association with a top-quark pair"
-        authors: "S. Frixione, V. Hirschi, D. Pagani, H.-S. Shao, M. Zaro"
-        journal: "JHEP 09 (2014) 065"
-        year: 2014
-        arxiv: "1407.0823"
-        doi: "10.1007/JHEP09(2014)065"
         note: ""
         tools: ["nlo-ew"]
 
@@ -979,24 +907,6 @@ contributing:
         note: ""
         tools: ["madweight"]
 
-      - title: "Unravelling tt̄h via the Matrix Element Method"
-        authors: "P. Artoisenet, P. de Aquino, F. Maltoni, O. Mattelaer"
-        journal: "Phys. Rev. Lett. 111 (2013) 091802"
-        year: 2013
-        arxiv: "1304.6414"
-        doi: "10.1103/PhysRevLett.111.091802"
-        note: ""
-        tools: ["madweight"]
-
-      - title: "Determination of differential cross sections from t anti-t fully leptonic, using the matrix element method"
-        authors: "A. Pin, O. Mattelaer"
-        journal: "Nuovo Cim. C 035N3 (2012) 229"
-        year: 2012
-        arxiv: ""
-        doi: "10.1393/ncc/i2012-11254-1"
-        note: ""
-        tools: ["madweight"]
-
       - title: "A new approach to matrix element re-weighting"
         authors: "O. Mattelaer"
         journal: ""
@@ -1046,6 +956,33 @@ contributing:
   - section: "Physics applications"
     id: "pubs-physics"
     papers:
+      - title: "Renormalisation group effects on SMEFT interpretations of LHC data"
+        authors: "R. Aoude, F. Maltoni, O. Mattelaer, C. Severi, E. Vryonidou"
+        journal: "JHEP 09 (2023) 191"
+        year: 2022
+        arxiv: "2212.05067"
+        doi: "10.1007/JHEP09(2023)191"
+        note: ""
+        tools: ["bsm"]
+
+      - title: "RIP Hbb̄: how other Higgs production modes conspire to kill a rare signal at the LHC"
+        authors: "D. Pagani, H.-S. Shao, M. Zaro"
+        journal: "JHEP 11 (2020) 036"
+        year: 2020
+        arxiv: "2005.10277"
+        doi: "10.1007/JHEP11(2020)036"
+        note: ""
+        tools: ["nlo-ew"]
+
+      - title: "The complete NLO corrections to dijet hadroproduction"
+        authors: "R. Frederix, S. Frixione, V. Hirschi, D. Pagani, H.-S. Shao, M. Zaro"
+        journal: "JHEP 04 (2017) 076"
+        year: 2016
+        arxiv: "1612.06548"
+        doi: "10.1007/JHEP04(2017)076"
+        note: ""
+        tools: ["nlo-ew"]
+
       - title: "Automated Neutrino Jet and Top Jet Predictions at Next-to-Leading-Order with Parton Shower Matching in Effective Left-Right Symmetric Models"
         authors: "O. Mattelaer, M. Mitra, R. Ruiz"
         journal: ""
@@ -1053,6 +990,16 @@ contributing:
         arxiv: "1610.08985"
         doi: ""
         note: ""
+        tools: ["bsm"]
+
+      - title: "Heavy-quark mass effects in Higgs plus jets production"
+        authors: "R. Frederix, S. Frixione, E. Vryonidou, M. Wiesemann"
+        journal: "JHEP 08 (2016) 006"
+        year: 2016
+        arxiv: "1604.03017"
+        doi: "10.1007/JHEP08(2016)006"
+        note: ""
+        tools: ["mcatnlo", "fxfx"]
 
       - title: "Fully-Automated Precision Predictions for Heavy Neutrino Production Mechanisms at Hadron Colliders"
         authors: "C. Degrande, O. Mattelaer, R. Ruiz, J. Turner"
@@ -1061,6 +1008,16 @@ contributing:
         arxiv: "1602.06957"
         doi: "10.1103/PhysRevD.94.053002"
         note: ""
+        tools: ["bsm"]
+
+      - title: "A study of multi-jet production in association with an electroweak vector boson"
+        authors: "R. Frederix, S. Frixione, A. Papaefstathiou, S. Prestel, P. Torrielli"
+        journal: "JHEP 02 (2016) 131"
+        year: 2015
+        arxiv: "1511.00847"
+        doi: "10.1007/JHEP02(2016)131"
+        note: ""
+        tools: ["mcatnlo", "fxfx"]
 
       - title: "Dark matter production through loop-induced processes at the LHC: the s-channel mediator case"
         authors: "O. Mattelaer, E. Vryonidou"
@@ -1069,6 +1026,34 @@ contributing:
         arxiv: "1508.00564"
         doi: "10.1140/epjc/s10052-015-3665-5"
         note: ""
+        tools: ["loop-induced"]
+
+      - title: "Electroweak and QCD corrections to top-pair hadroproduction in association with heavy bosons"
+        authors: "S. Frixione, V. Hirschi, D. Pagani, H.-S. Shao, M. Zaro"
+        journal: "JHEP 06 (2015) 184"
+        year: 2015
+        arxiv: "1504.03446"
+        doi: "10.1007/JHEP06(2015)184"
+        note: ""
+        tools: ["nlo-ew"]
+
+      - title: "Higgs production in association with bottom quarks"
+        authors: "M. Wiesemann, R. Frederix, S. Frixione, V. Hirschi, F. Maltoni, P. Torrielli"
+        journal: "JHEP 02 (2015) 132"
+        year: 2014
+        arxiv: "1409.5301"
+        doi: "10.1007/JHEP02(2015)132"
+        note: ""
+        tools: ["mcatnlo"]
+
+      - title: "Weak corrections to Higgs hadroproduction in association with a top-quark pair"
+        authors: "S. Frixione, V. Hirschi, D. Pagani, H.-S. Shao, M. Zaro"
+        journal: "JHEP 09 (2014) 065"
+        year: 2014
+        arxiv: "1407.0823"
+        doi: "10.1007/JHEP09(2014)065"
+        note: ""
+        tools: ["nlo-ew"]
 
       - title: "Higgs pair production at the LHC with NLO and parton-shower effects"
         authors: "R. Frederix, S. Frixione, V. Hirschi, F. Maltoni, O. Mattelaer, P. Torrielli, E. Vryonidou, M. Zaro"
@@ -1077,6 +1062,25 @@ contributing:
         arxiv: "1401.7340"
         doi: "10.1016/j.physletb.2014.03.026"
         note: ""
+        tools: ["mcatnlo", "loop-induced"]
+
+      - title: "Unravelling tt̄h via the Matrix Element Method"
+        authors: "P. Artoisenet, P. de Aquino, F. Maltoni, O. Mattelaer"
+        journal: "Phys. Rev. Lett. 111 (2013) 091802"
+        year: 2013
+        arxiv: "1304.6414"
+        doi: "10.1103/PhysRevLett.111.091802"
+        note: ""
+        tools: ["madweight"]
+
+      - title: "Determination of differential cross sections from t anti-t fully leptonic, using the matrix element method"
+        authors: "A. Pin, O. Mattelaer"
+        journal: "Nuovo Cim. C 035N3 (2012) 229"
+        year: 2012
+        arxiv: ""
+        doi: "10.1393/ncc/i2012-11254-1"
+        note: ""
+        tools: ["madweight"]
 
 external:
   - title: "PineAPPL: combining EW and QCD corrections for fast evaluation of LHC processes"
