@@ -103,6 +103,15 @@ contributing:
         note: ""
         tools: ["onia"]
 
+      - title: "The Four Polarizations of the W at High Energies"
+        authors: "T. Basu, R. Ruiz"
+        journal: ""
+        year: 2025
+        arxiv: "2512.10015"
+        doi: ""
+        note: ""
+        tools: ["polarised"]
+
       - title: "Automated event generation for S-wave quarkonium and leptonium production in NRQCD and NRQED"
         authors: "A. Colpani Serri, C. A. Flett, J.-P. Lansberg, O. Mattelaer, H.-S. Shao, L. Simon"
         journal: "JHEP 02 (2026) 159"
@@ -964,6 +973,15 @@ contributing:
         doi: "10.1007/JHEP09(2023)191"
         note: ""
         tools: ["bsm"]
+
+      - title: "Vector boson fusion at multi-TeV muon colliders"
+        authors: "A. Costantini, F. De Lillo, F. Maltoni, L. Mantani, O. Mattelaer, R. Ruiz, X. Zhao"
+        journal: "JHEP 09 (2020) 080"
+        year: 2020
+        arxiv: "2005.10289"
+        doi: "10.1007/JHEP09(2020)080"
+        note: ""
+        tools: ["lepton"]
 
       - title: "RIP Hbb̄: how other Higgs production modes conspire to kill a rare signal at the LHC"
         authors: "D. Pagani, H.-S. Shao, M. Zaro"

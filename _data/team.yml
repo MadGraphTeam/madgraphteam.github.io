@@ -122,12 +122,12 @@ people:
     tools: ["madmatrix", "madtrex", "nlo-hardware"]
 
   - name: "Richard Ruiz"
-    role: "Polarised predictions and the effective vector-boson approximation"
+    role: "Polarised predictions, the effective vector-boson approximation and BSM"
     affiliations: ["IFJ PAN"]
     url: "https://th.ifj.edu.pl/rruiz/"
     inspire: "https://inspirehep.net/authors/1054727"
     photo: "/assets/images/team/richard-ruiz.png"
-    tools: ["madevent", "polarised", "eva"]
+    tools: ["madevent", "polarised", "eva", "bsm"]
 
   - name: "Hua-Sheng Shao"
     role: "Quarkonia, photon-induced processes and higher-order corrections"
