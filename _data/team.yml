@@ -86,8 +86,9 @@ people:
   - name: "Kentarou Mawatari"
     role: "New physics and efficient amplitude simulations"
     affiliations: ["Iwate University"]
-    url: "https://www.se.iwate-u.ac.jp/en/teacher/mawatari-kentarou/"
+    url: "https://physics.edu.iwate-u.ac.jp"
     inspire: "https://inspirehep.net/authors/998210"
+    photo: "/assets/images/team/kentarou-mawatari.jpg"
     tools: ["madstr", "gauge", "bsm"]
 
   - name: "Luca Maxia"
