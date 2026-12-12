@@ -251,6 +251,15 @@ contributing:
   - section: "Hardware acceleration and performance"
     id: "pubs-hardware"
     papers:
+      - title: "Lord of the Precision, the Two Floats: Double-Word Arithmetic for Complex Numbers"
+        authors: "F. Stloukal, F. Jézéquel"
+        journal: ""
+        year: 2026
+        arxiv: "2611.08371"
+        doi: ""
+        note: ""
+        tools: ["madmatrix"]
+
       - title: "MadVfold: accelerating NLO event generation and reducing negative weights with SIMD vectorization and GPUs"
         authors: "A. Valassi"
         journal: ""

@@ -152,7 +152,8 @@ people:
 
   - name: "František Stloukal"
     role: "Mixed precision and performance"
-    affiliations: ["CERN"]
+    affiliations: ["CERN", "Sorbonne Université"]
+    photo: "/assets/images/team/frantisek-stloukal.jpg"
     tools: ["madmatrix", "aloha", "madspace"]
 
   - name: "Paolo Torrielli"
