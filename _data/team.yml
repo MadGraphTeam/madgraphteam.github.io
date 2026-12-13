@@ -138,9 +138,10 @@ people:
     tools: ["madgraph", "madloop", "madstr", "gamma-upc", "bsm", "onia", "nlo-ew", "asymmetric"]
 
   - name: "Lukas Simon"
-    role: "Quarkonia, leptonia and ultra-peripheral collisions"
+    role: "Quarkonia and photon-induced processes"
     affiliations: ["University of Turin"]
     inspire: "https://inspirehep.net/authors/1760366"
+    photo: "/assets/images/team/lukas-simon.jpg"
     tools: ["amplicol", "gamma-upc", "onia"]
 
   - name: "Tim Stelzer"

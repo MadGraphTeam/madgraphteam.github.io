@@ -78,19 +78,19 @@ contributing:
 
       - title: "Bound-state production in MadGraph5_aMC@NLO"
         authors: "A. Colpani Serri, C. A. Flett, J.-P. Lansberg, O. Mattelaer, H.-S. Shao, L. Simon"
-        journal: ""
+        journal: "PoS (DIS2026) 182"
         year: 2026
         arxiv: "2609.17337"
-        doi: ""
+        doi: "10.22323/1.515.0182"
         note: ""
         tools: ["onia"]
 
       - title: "Automated NRQCD and NRQED simulations of quarkonium and leptonium production with P-wave states and physical-mass effects"
         authors: "L. Maxia, H.-S. Shao, L. Simon"
-        journal: ""
+        journal: "JHEP 12 (2026) 031"
         year: 2026
         arxiv: "2607.26739"
-        doi: ""
+        doi: "10.1007/JHEP12(2026)031"
         note: ""
         tools: ["onia"]
 
