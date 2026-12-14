@@ -95,6 +95,7 @@ people:
     role: "Quarkonia, leptonia and photon-induced processes"
     affiliations: ["LPTHE"]
     inspire: "https://inspirehep.net/authors/2771634"
+    photo: "/assets/images/team/luca-maxia.jpg"
     tools: ["gamma-upc", "onia"]
 
   - name: "Davide Pagani"
