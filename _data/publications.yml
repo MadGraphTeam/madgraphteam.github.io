@@ -1,6 +1,6 @@
 main:
   - title: "Physics simulations with MadGraph7"
-    authors: "MadGraph Collaboration"
+    authors: "S. Argyropoulos, V. Durupt, R. Frederix, S. Frixione, T. Heimel, V. Hirschi, L. Jerala, F. Maltoni, D. Massaro, O. Mattelaer, K. Mawatari, L. Maxia, D. Pagani, T. Plehn, S. Roiser, R. Ruiz, H.-S. Shao, L. Simon, T. Stelzer, F. Stloukal, P. Torrielli, A. Valassi, T. Vitos, Z. Wettersten, R. Winterhalder, M. Zaro"
     journal: ""
     year: 2026
     arxiv: "2612.27381"
