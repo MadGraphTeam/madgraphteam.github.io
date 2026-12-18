@@ -3,9 +3,9 @@ main:
     authors: "MadGraph Collaboration"
     journal: ""
     year: 2026
-    arxiv: ""
+    arxiv: "2612.27381"
     doi: ""
-    note: "In preparation"
+    note: ""
     tools: ["madgraph"]
 
   - title: "The automation of next-to-leading order electroweak calculations"
