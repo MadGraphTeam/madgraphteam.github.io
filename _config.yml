@@ -34,7 +34,6 @@ madnis_url:       "https://madnis.madgraph.org/stable/"           # MadNIS docum
 launchpad_url:  "https://launchpad.net/mg5amcnlo"
 launchpad_faq:  "https://answers.launchpad.net/mg5amcnlo"
 online_url:     "https://nloaccess.in2p3.fr/tools/MG5/index"   # run online (NLOAccess) — MG5
-mirror_infn:    "https://madgraph.mi.infn.it"                  # download mirror (INFN, Milan)
 
 # MadGraph7 links
 mg7_github_url:   "https://github.com/MadGraphTeam/MadGraph7"
